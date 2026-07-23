@@ -1,0 +1,439 @@
+.tagdel .txt {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    align-self: flex-end;
+    height: 90px;
+    flex-wrap: wrap;
+    color: gold;
+    background-color: rgba(0, 0, 0, 0.6);
+
+    border-radius: 10px;
+    font-size: 40px;
+    /* animation: floa 1.5s ease-in-out infinite alternate; */
+    display: flex;
+    padding: 0px 5px;
+    margin-left: 50px;
+    font-style: oblique;
+    font-family: serif;
+
+
+}
+
+.tagdel .txt::after {
+    content: "";
+    width: 20%;
+    /* take full row */
+    height: 4px;
+    align-self: center;
+    display: block;
+    background: #ffc107;
+    border-radius: 50px;
+    margin-top: 5px;
+    margin: auto;
+}
+
+.tagdel .txt img {
+    width: 50px;
+    height: 50px;
+    display: block;
+    background: none;
+}
+
+.welcomemsg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.welcomemsg h1,
+.welcomemsg h3 {
+    padding: 0px;
+    margin: 0px;
+}
+
+.welcomemsg h1 {
+    color: rgb(78, 9, 9);
+    margin-top: 20px;
+}
+
+.welcomemsg h3 {
+    color: rgb(213, 170, 13);
+}
+
+.welcomemsg p {
+    color: rgb(213, 170, 13);
+    max-width: 800px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+
+
+@media (max-width:768px) {
+    .tagdel {
+
+
+        background-size: 190%;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 70vh;
+        margin-top: 20px;
+
+    }
+
+    .tagdel .txt {
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+    }
+
+    .welcomemsg h1,
+    .welcomemsg h3 {
+        text-align: center;
+    }
+
+
+
+}
+
+.placessection {
+    padding: 40px;
+    text-align: center;
+}
+
+.placescontainer {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.placecard {
+    width: 250px;
+    /* background: #fdecd1d1; */
+    position: relative;
+    background-image: radial-gradient(circle at top, #ffffffd1, #ffd99dd1, #fdecd1d1);
+    color: rgb(84, 0, 0);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    transition: 0.3s;
+    border: 1px dotted brown;
+}
+
+.placecard img {
+    width: 100%;
+    height: 150px;
+    /* object-fit: cover; */
+    transition: 0.3s;
+}
+
+.placecard:hover {
+    border: 1px solid brown;
+    box-shadow: 0px 4px 5px goldenrod;
+    transform: translatey(-5px);
+
+}
+
+
+
+.placeshead {
+
+    overflow: hidden;
+    color: rgb(89, 7, 7);
+    text-shadow: 0px 0px 5px #ffc107;
+    animation: opacitya 0.8s ease alternate infinite;
+
+}
+
+
+
+@keyframes opacitya {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+.placecard a {
+    transition-duration: 0.3s;
+    text-decoration: none;
+    transition: 0.3s;
+    color: #6e0909;
+    transition: 0.3s;
+
+
+}
+
+.placecard a:hover img {
+    filter: blur(5px) brightness(50%);
+
+
+}
+
+.placecard .clickmsg {
+    position: absolute;
+    top: 125px;
+    /* text-align: center; */
+    width: 100%;
+    font-size: 19px;
+    margin: auto;
+    opacity: 0;
+    top: 30%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+}
+
+.placecard a:hover .clickmsg {
+    opacity: 1;
+    color: #ffc107;
+    text-shadow: 0px 0px 4px #3b0000;
+}
+
+@media (max-width:768px) {
+    .placecard{
+        z-index:-2 ;
+    }
+}
+
+.mapcontainer iframe {
+    width: 300;
+    height: 200;
+    border: 0;
+    border-radius: 10px;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0px 0px 5px rgb(255, 234, 181);
+}
+
+.mapcontainer iframe:hover {
+    transform: translatey(-5px);
+    box-shadow: 0px 5px 5px rgb(196, 143, 10);
+
+}
+
+.footer {
+    background-color: rgb(75, 15, 26);
+    color: rgb(212, 175, 55);
+    padding: 40px 20px 10px;
+    margin-top: 50px;
+}
+
+.footercontainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footersection {
+    display: flex;
+    flex-direction: column;
+    min-width: 200px;
+}
+
+.footersection h2,
+.footersection h3 {
+    margin-bottom: 10px;
+    color: gold;
+}
+
+.footersection p,
+.footersection a {
+    font-size: 18px;
+    color: rgb(212, 175, 55);
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+}
+
+.footersection a:hover {
+    color: rgb(248, 205, 32);
+}
+
+
+.footerbot {
+    text-align: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.519);
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 19px;
+    background-color: rgb(75, 15, 26);
+    color: rgb(212, 175, 55);
+    margin: 0;
+}
+
+
+.visitall {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.visitall h2 {
+    color: #3b0000;
+}
+
+.visitall a {
+    padding: 10px 15px;
+    text-decoration: none;
+    background-image: radial-gradient(circle, rgba(120, 17, 17, 0.918)10%, rgb(115, 19, 19), rgb(90, 11, 11));
+    color: #ffc107;
+    font-size: 18px;
+    box-shadow: 0px 0px 5px goldenrod;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.visitall a:hover {
+    transform: scale(1.09);
+
+    color: #6e0909;
+    background: radial-gradient(circle,
+            rgba(238, 238, 96, 0.918),
+            rgb(212, 187, 24));
+}
+
+/* ===== NEW DELHI SECTIONS ===== */
+
+/* 1. Property-Specific Gallery */
+/* .delhi-gallery {
+    padding: 50px 20px;
+    background-color: rgba(255, 255, 255, 0.5);
+    }
+    
+    .gallery-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        margin-top: 30px;
+        }
+
+        .gallery-grid img {
+            width: 45%;
+            max-width: 400px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+            border: 2px solid goldenrod;
+            transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 20px goldenrod;
+    } */
+
+/* 2. Transit Info */
+.transitinfo {
+    padding: 50px 20px;
+    margin-top: 50px;
+    background-image: radial-gradient(circle at bottom, rgba(253, 247, 235, 1) 0%, rgba(240, 230, 210, 1) 100%);
+}
+
+.transitinfo h1 {
+    color: #6e0909;
+}
+
+.transitcards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.tcard {
+    background: white;
+
+    height: 150px;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgb(125, 12, 12);
+    box-shadow: 0px 5px 15px rgba(75, 15, 26, 0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.tcard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(212, 175, 55, 0.4);
+    border-color: goldenrod;
+}
+
+.tcard h3 {
+    color: rgb(109, 5, 5);
+    margin-bottom: 10px;
+}
+
+.transitcards a {
+    text-decoration: none;
+}
+
+.tcard p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* @media (max-width: 768px) {
+    .gallery-grid img {
+        width: 100%;
+        }
+        } */
+
+
+body.dark .placecard {
+    background-image: radial-gradient(circle at top, rgb(255, 255, 255), rgb(150, 39, 39), rgb(44, 0, 0));
+    color: rgb(249, 227, 227);
+
+}
+
+body.dark .placecard:hover {
+    border: 1px solid brown;
+    box-shadow: 0px 4px 5px rgb(254, 216, 121);
+
+
+}
+
+body.dark .placecard img {
+    filter: brightness(85%);
+}
+
+body.dark .welcomemsg h3 {
+    color: white;
+}
+
+body.dark .placecard a:hover img {
+    filter: blur(5px) brightness(50%);
+
+
+}
+
+body.dark .transitinfo{
+    background-image: radial-gradient(circle at top, rgba(93, 1, 1, 0.98) 10%, #430110, #500113, #48010e);
+}
+
+body.dark .tcard{
+        background-image: radial-gradient(circle at top, rgb(106, 3, 3) 10%, #430110, #500113, #48010e);
+        
+
+}
+
+
+body.dark .tcard p{
+    color: whitesmoke;
+}

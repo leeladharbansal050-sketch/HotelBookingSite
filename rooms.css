@@ -1,0 +1,718 @@
+.rooms-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* height: 400px; */
+    gap: 30px;
+    padding: 30px;
+}
+
+.room-card {
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    height: 90%;
+    border-radius: 15px;
+    overflow: hidden;
+    /* background: rgb(255, 255, 255); */
+
+    background-image: radial-gradient(circle, rgb(252, 245, 206), rgba(248, 103, 103, 0.429));
+    box-shadow: 0px 0px 15px rgba(75, 15, 26, 0.5);
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.room-card:hover {
+    transform: scale(1.07);
+}
+
+.room-badge {
+    font-family: 'Times New Roman', Times, serif;
+    width: 20%;
+    margin-top: 5px;
+    margin-left: 5px;
+    padding: 3px 10px;
+    background-color: rgba(255, 217, 0, 0.326);
+    border-radius: 40px;
+    border: 2px solid gold;
+    color: rgb(80, 68, 7);
+}
+
+.room-card img {
+    width: 100%;
+    height: 250px;
+}
+
+/* 
+.room-card .overlay{
+    /* align-self: center; */
+
+/* margin: auto;
+    display: none;
+    position: absolute;
+    top: 0;
+    text-align: center;
+    justify-content: center;
+     width: 100%;
+    height: 250px;
+    align-items: center;
+    justify-content: center;
+    background-color: #201a1a7b;
+    color: white;
+    
+   opacity: 0;
+    
+   
+    
+}*/
+/* .room-card .overlay p{
+    top: 525px;
+}
+.room-card .overhover:hover .overlay{
+    display: block;
+         opacity: 1;
+         transition: opacity 5s;
+
+} */
+
+.room-card .overhover {
+    position: relative;
+}
+
+.room-card .overhover:hover {
+    cursor: pointer;
+}
+
+.room-card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(32, 26, 26, 0.441);
+    color: rgb(255, 216, 99);
+    backdrop-filter: blur(4px);
+    font-size: larger;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    transition: 0.4s ease;
+}
+
+
+.room-card .overhover:hover .overlay {
+    opacity: 1;
+}
+
+/* .room-card img:hover{
+cursor: pointer;
+overflow: hidden;
+} */
+
+.room-card h3 {
+    margin: 10px 0;
+}
+
+.room-card p {
+    padding: 0 10px;
+    font-size: small;
+}
+
+.footer {
+    text-align: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 13px;
+
+
+
+}
+
+.rooms-container {
+    animation: Fade 1s ease both;
+
+}
+
+.booksection {
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    margin-bottom: 0%;
+    padding: 15px 10px;
+}
+
+.price {
+    align-self: flex-end;
+    color: #790a0a;
+    font-size: large;
+}
+
+.bookbtn {
+    width: max-content;
+    height: 100%;
+    border-radius: 10px;
+    background: radial-gradient(circle,
+            rgba(120, 6, 6, 0.7),
+            rgb(110, 3, 3));
+    padding: 10px 15px;
+    text-align: center;
+
+    align-self: flex-end;
+    color: gold;
+    font-weight: bold;
+}
+
+
+
+button {
+    border: none;
+}
+
+.bookbtn:hover {
+    transform: scale(1.02);
+
+    transition-duration: 0.3s;
+    background: radial-gradient(circle,
+            rgba(238, 238, 96, 0.918),
+            rgb(229, 201, 16));
+    text-decoration: none;
+    color: rgb(137, 11, 11);
+    font-size: large;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+
+#backToTop {
+    position: fixed;
+    bottom: 90px;
+    right: 28px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    background: radial-gradient(circle, rgba(120, 6, 6, 0.85), rgb(110, 3, 3));
+    color: gold;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s, transform 0.2s;
+    box-shadow: 0 4px 15px rgba(75, 15, 26, 0.45);
+    line-height: 1;
+}
+
+#backToTop:hover {
+    transform: scale(1.12);
+}
+
+/* --- Booking Modal --- */
+#bookingbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 100;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.bookbox {
+    background: rgb(248, 236, 223);
+    border-radius: 18px;
+    padding: 36px 32px;
+    width: 100%;
+    max-width: 480px;
+    border-top: 5px solid gold;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    animation: Fade 0.35s ease both;
+    
+}
+
+.bookbox h2 {
+    text-align: center;
+    color: rgb(75, 15, 26);
+    margin-bottom: 4px;
+    font-size: 1.6rem;
+}
+
+.bookbox .room-summary {
+    text-align: center;
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.bookbox .room-summary b{
+    color: rgb(110, 3, 3);
+}
+form{
+    overflow: hidden;
+}
+
+.bookbox label {
+    display: block;
+    font-size: 19px;
+    font-weight: bold;
+    color: rgb(75, 15, 26);
+    margin-bottom: 5px;
+    margin-top: 14px;
+}
+
+.bookbox input,
+.bookbox select {
+    width: 80%;
+    padding: 11px 14px;
+    border: 1px solid rgba(75, 15, 26, 0.35);
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+   
+    transition: border-color 0.25s;
+}
+
+.bookbox input:focus,
+.bookbox select:focus {
+    border-color: rgb(75, 15, 26);
+    box-shadow: 0 0 6px rgba(75, 15, 26, 0.2);
+}
+
+.bookbox .bookdates {
+    display: flex;
+  justify-content: space-between;
+   
+}
+.bookbox .bookdates div{
+    width: 40%;
+}
+
+
+.guestname{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+
+.guestname div{
+    width: 40%;
+}
+
+
+
+.bookbox .bookboxbtns {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.bookbox .bookingsubmit {
+    flex: 2;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: radial-gradient(circle, rgba(120, 6, 6, 0.8), rgb(110, 3, 3));
+    color: gold;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bookbox .bookingsubmit:hover {
+    background: radial-gradient(circle, gold, goldenrod);
+    color: rgb(75, 15, 26);
+}
+
+.bookbox .bookingcancel {
+    display: flex;
+    padding: 13px;
+    border: 2px solid rgba(75, 15, 26, 0.3);
+    border-radius: 10px;
+    background: white;
+    color: rgb(75, 15, 26);
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bookbox .bookingcancel:hover {
+    background: rgba(75, 15, 26, 0.08);
+}
+
+.closex {
+width: 100%;
+    top: 14px;
+text-align: right;
+    right: 18px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #888;
+    
+    background: none;
+    border: none;
+}
+
+.closex:hover {
+    color: rgb(110, 3, 3);
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .room-card {
+        width: 90%;
+
+    }
+
+    .room-card h3,
+    .room-card p {
+        font-size: larger;
+    }
+
+    body {
+        height: 100%;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .room-card:hover {
+        transform: none;
+    }
+
+    .bookbtn a:active {
+        transform: none;
+    }
+
+
+}
+
+
+body.dark .price,
+body.dark .room-badge {
+    color: rgb(242, 242, 242);
+}
+
+
+@media (max-width:1024px) {
+    .bookbtn a {
+        font-size: medium;
+    }
+
+    .bookbtn {
+
+        padding: 5px 5px;
+    }
+
+    .price {
+        font-size: medium;
+    }
+
+}
+
+.inform {
+    margin-top: 10px;
+    padding: 10px 15px;
+
+
+}
+
+.inform h3,
+.inform h2 {
+    text-align: center;
+    word-spacing: 5px;
+
+}
+
+
+.inform::before {
+    content: " ";
+    display: block;
+    width: 50px;
+    height: 5px;
+    border-radius: 40%;
+
+    margin: auto;
+    background-color: gold;
+}
+
+.amenities h1,
+.explore h1 {
+
+    color: rgb(85, 4, 4);
+    text-shadow: 0px 0px 2px goldenrod;
+}
+
+
+
+.amenities {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.de {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    width: 80vw;
+    gap: 15px;
+
+
+}
+
+.de div {
+    width: 45%;
+    height: 50px;
+    font-size: x-large;
+    justify-content: flex-start;
+    display: flex;
+    align-items: center;
+
+}
+
+.de div p {
+    text-align: center;
+}
+
+
+
+.explore {
+    display: flex;
+    margin-top: 25px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider {
+    position: relative;
+    width: 70%;
+    margin: auto;
+}
+
+.room {
+    display: none;
+    position: relative;
+}
+
+.page.active .room.active {
+    display: block;
+    position: relative;
+    z-index: 1;
+}
+
+.room img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.slide-caption {
+    position: absolute;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.5);
+    color: goldenrod;
+    padding: 8px 8px;
+    height: 30px;
+
+    border-radius: 0px 0px 15px 15px;
+    backdrop-filter: blur(10px);
+}
+
+.prev,
+.next {
+    position: absolute;
+    top: 50%;
+    border-radius: 50%;
+    /* transform: translateY(-50%); */
+    background: rgba(0, 0, 0, 0.441);
+    color: gold;
+    border: none;
+    font-size: 22px;
+    backdrop-filter: blur(10px);
+    border: 1px solid goldenrod;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+
+.page {
+    display: none;
+
+}
+
+.page.active {
+    display: block;
+}
+
+.inline-booking-container {
+    position: sticky;
+    top: 100px;
+    z-index: 10;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 900px;
+    background: rgba(248, 236, 223, 0.427);
+    border-radius: 12px;
+    padding: 15px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border-top: 3px solid gold;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.inline-booking-msg {
+    font-size: 1.1rem;
+    color: rgb(75, 15, 26);
+    padding: 10px;
+}
+
+.inline-booking-msg a {
+    color: rgb(110, 3, 3);
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.inline-booking-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.inline-booking-form input,
+.inline-booking-form select {
+    flex: 1;
+    min-width: 130px;
+    padding: 10px;
+    border: 1px solid rgba(75, 15, 26, 0.3);
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+.inline-booking-form input:focus,
+.inline-booking-form select:focus {
+    border-color: rgb(75, 15, 26);
+    box-shadow: 0 0 5px rgba(75, 15, 26, 0.2);
+}
+
+.inline-booking-form button {
+    padding: 10px 20px;
+    background: radial-gradient(circle, rgba(120, 6, 6, 0.8), rgb(110, 3, 3));
+    color: gold;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    min-width: 120px;
+    font-size: 15px;
+}
+
+.inline-booking-form button:hover {
+    background: radial-gradient(circle, gold, goldenrod);
+    color: rgb(75, 15, 26);
+}
+
+@media (max-width: 768px) {
+    .bookbox{
+        width: 80%;
+    }
+
+
+    .inline-booking-container {
+        position: static;
+        
+        padding: 12px 15px;
+    }
+
+    .inline-booking-form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .inline-booking-form input[name="name"] {
+        grid-column: span 2;
+    }
+
+    .inline-booking-form input,
+    .inline-booking-form select,
+    .inline-booking-form button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
+
+body.dark .bookbox {
+    background-color: #790a0a;
+}
+body.dark .bookbox .room-summary{
+    color: gold;
+}
+body.dark .bookbox #bookrmname,
+body.dark .bookbox #bookrmprice{
+    color: whitesmoke;
+}
+body.dark .bookbox label{
+    color:rgb(194, 167, 19);
+}
+
+body.dark .bookbox input{
+    background-color: whitesmoke;
+    color: black;
+}
+body.dark .bookbox input::placeholder{
+    color: black;
+}
+body.dark .bookbox .bookingsubmit{
+    background: radial-gradient(circle, gold, goldenrod);
+    color: #790a0a;
+}
+
+body.dark .bookbox .bookingsubmit:hover{
+    background: radial-gradient(circle, rgb(135, 11, 11), rgb(58, 4, 4));
+    color:gold ;
+}
+body.dark .bookbox .bookingcancel:hover{
+color: gold;
+}
+
+body.dark .bookbox .closex{
+    color: goldenrod;
+}

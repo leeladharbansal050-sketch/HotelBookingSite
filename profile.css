@@ -1,0 +1,357 @@
+
+
+body {
+  background: #f0e0c0;
+  color: #1a0000;
+  min-height: 100vh;
+}
+
+
+.page {
+  max-width: 900px;
+  margin: 120px auto 0;
+  padding: 2.5rem 2rem 5rem;
+  animation: fadeUp .45s ease both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: #fff4de;
+  border: 1px solid rgba(201, 168, 76, .25);
+  border-radius: 8px;
+  padding: 2rem 2.5rem;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(to right, #480909, #2d2a22, #3f0402);
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #1a0000;
+  color: #c9a84c;
+ 
+  font-family: 'Cinzel', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #e8c96d;
+  flex-shrink: 0;
+  box-shadow: 0 4px 20px rgba(201, 168, 76, .3);
+}
+
+.info {
+  flex: 1;
+}
+
+.info .name {
+  font-family: 'Cinzel', serif;
+  font-size: 1.6rem;
+  color: #63110b;
+  letter-spacing: .05em;
+  margin-bottom: .3rem;
+}
+
+.info .email {
+  font-size: .9rem;
+  color: rgba(0, 0, 0, 0.6);
+  margin-bottom: .6rem;
+}
+
+.member {
+  display: inline-block;
+  background: rgba(201, 168, 76, .15);
+  border: 1px solid rgba(201, 168, 76, .4);
+  color: #3a1414;
+  font-family: 'Cinzel', serif;
+  font-size: .65rem;
+  letter-spacing: .15em;
+  padding: .25rem .75rem;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+
+.btn-logout {
+  background: transparent;
+  border: 1.5px solid rgba(201, 168, 76, .4);
+  color: #380909;
+  font-family: 'Cinzel', serif;
+  font-size: .72rem;
+  letter-spacing: .1em;
+  padding: .4rem 1rem;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+  align-self: flex-start;
+}
+
+.btn-logout:hover {
+  background: #c9a84c;
+  color: #1a0000;
+}
+
+
+.section{
+  font-family: 'Cinzel', serif;
+  font-size: .78rem;
+  letter-spacing: .18em;
+  color: #000000;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.section::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(201, 168, 76, .2);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: #3b0000;
+  border: 1px solid rgba(201, 168, 76, .15);
+  border-radius: 6px;
+  padding: 1.1rem 1.4rem;
+}
+
+.card .label {
+  font-family: 'Cinzel', serif;
+  font-size: .65rem;
+  letter-spacing: .15em;
+  color: #c9a84c;
+  text-transform: uppercase;
+  margin-bottom: .4rem;
+}
+
+.card .value {
+  font-size: .95rem;
+  color: #f5e6c0;
+  font-weight: 700;
+}
+
+
+.booking-card {
+  background: #3b0000;
+  border: 1px solid rgba(201, 168, 76, .2);
+  border-radius: 8px;
+  padding: 1.5rem 1.8rem;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.booking-card::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #c9a84c;
+}
+
+.booking-card .no-booking {
+  text-align: center;
+  padding: 1.5rem 0;
+  color: rgba(240, 224, 192, .6);
+  font-style: italic;
+  font-size: .9rem;
+}
+
+.booking-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.booking-dest {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-style: italic;
+  color: #e8c96d;
+  margin-bottom: .3rem;
+}
+
+.booking-dates {
+  font-size: .83rem;
+  color: rgba(240, 224, 192, .6);
+}
+
+.booking-dates span {
+  color: #f5e6c0;
+  font-weight: 700;
+}
+
+.booking-status {
+  display: inline-block;
+  background: rgba(80, 200, 80, .12);
+  border: 1px solid rgba(80, 200, 80, .35);
+  color: #7ddd7d;
+  font-family: 'Cinzel', serif;
+  font-size: .65rem;
+  letter-spacing: .12em;
+  padding: .25rem .75rem;
+  border-radius: 2px;
+  text-transform: uppercase;
+}
+
+.booking-meta {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.booking-item .bk-label {
+  font-size: .7rem;
+  color: #c9a84c;
+  font-family: 'Cinzel', serif;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: .2rem;
+}
+
+.booking-item .bk-value {
+  font-size: .9rem;
+  color: #f5e6c0;
+  font-weight: 700;
+} 
+
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn-action {
+  background: transparent;
+  border: 1.5px solid rgba(201, 168, 76, .4);
+  color: #c9a84c;
+  font-family: 'Cinzel', serif;
+  font-size: .78rem;
+  letter-spacing: .1em;
+  padding: .55rem 1.4rem;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+  text-transform: uppercase;
+}
+
+.btn-action:hover {
+  background: #c9a84c;
+  color: #1a0000;
+}
+
+.btn-action.primary {
+  background: #c9a84c;
+  color: #1a0000;
+}
+
+.btn-action.primary:hover {
+  background: #e8c96d;
+}
+
+@media(max-width:600px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+  }}
+
+
+body.dark body{background: #1a0000;
+  /* font-family: 'Lato', sans-serif; */
+  color: #f0e0c0;
+  min-height: 100vh;
+}
+
+
+body.dark  .header{
+   background: #3b0000;
+}
+
+body.dark .avatar{
+  background: #c9a84c;
+    color: #1a0000;
+
+}
+
+body.dark .header::before{
+    background: linear-gradient(to right, #c9a84c, #e8c96d, #c9a84c);
+
+}
+
+body.dark .info .name{
+    color: #e8c96d;
+
+}
+body.dark .info .email{
+
+  color: rgba(240, 224, 192, .6);
+}
+
+body.dark .member{
+
+
+  background: rgba(201, 168, 76, .15);
+    border: 1px solid rgba(201, 168, 76, .4);
+    color: #c9a84c;
+}
+
+body.dark .btn-logout {
+  
+
+ 
+    color: #c9a84c;
+  }
+  body.dark .section{
+    
+    color: #c9a84c;
+}

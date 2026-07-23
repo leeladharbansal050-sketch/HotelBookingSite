@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Reviews</title>
+  <link rel="stylesheet" href="index.css">
+
+  <link rel="shortcut icon" href="images/alphabet logo crop.png" type="image/x-icon">
+  <link rel="stylesheet" href="feedback.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="navtitle">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+            <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+            <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+                <div class="dropdown-content">
+                    <a href="restaurant.html">Restaurant</a>
+                    <a href="meeting.html">Meeting Hall</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="feedback.html" class="feedback">Feedback</a>
+                    <a href="about.html">About Us</a>
+                </div>
+            </div>
+        </div>
+        <div class="navlogin">
+            <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+        </div>
+
+    </nav>
+
+
+    <nav class="navbarm">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="menum">
+            <div class="navlogin">
+                <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+        <div class="navtitle" id="sidebar">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+            <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+            <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+            <div class="nv-feedback">    <a href="feedback.html" class="feedback">Feedback</a> </div>
+            <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+            <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+                        <button onclick="toggleTheme()" id="themeBtn"></button>
+
+        </div>
+    </nav>
+
+  
+    <div class="tag">
+        <div class="txt" color: rgb(201, 189, 18);>What Our Customers Says</div>
+
+    </div>
+    <div class="rating-box">
+        <div class="stat">
+            <div class="number">4.8</div>
+            <div class="label">Overall Rating</div>
+        </div>
+        <div class="divider"></div>
+        <div class="stat">
+            <div class="number" id="totalReviews">7</div>
+            <div class="label">Total Reviews</div>
+        </div>
+        <div class="divider"></div>
+        <div class="stat">
+            <div class="number">97%</div>
+            <div class="label">Recommend Us</div>
+        </div>
+    </div>
+
+
+
+  <div class="reviews-section">
+    <h2>Guest Reviews</h2>
+  </div>
+
+    <!-- Review 1 -->
+    <div class="container">
+        <div class="card">
+            <div class="name">Arjun Mehta</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Amazing Stay!</div>
+            <div class="text">The room was spotless and the staff were incredibly helpful. Will definitely come back!</div>
+        </div>
+
+    <!-- Review 2 -->
+        <div class="card">
+            <div class="name">Priya Singh</div>
+            <div class="stars">★★★★☆</div>
+            <div class="title">Great Location</div>
+            <div class="text">Loved the location and the breakfast was delicious. The pool could be a bit bigger but overall a great experience.</div>
+        </div>
+
+    <!-- Review 3 -->
+        <div class="card">
+            <div class="name">Rahul Verma</div>
+            <div class="stars">★★★☆☆</div>
+            <div class="title">Decent but Room for Improvement</div>
+            <div class="text">The hotel is nice but check-in took too long. The restaurant food was excellent though.</div>
+        </div>
+        <div class="card">
+                <div class="name">Neha Joshi</div>
+                <div class="stars">★★★★★</div>
+                <div class="title">Absolutely Loved It!</div>
+                <div class="text">From check-in to check-out, everything was flawless. The housekeeping team was
+                    thorough and the bed linen was fresh every single day. One of the best hotel experiences I have had
+                    in India.</div>
+            </div>
+
+           
+            <div class="card">
+                <div class="name">Amit Saxena</div>
+                <div class="stars">★★★★☆</div>
+                <div class="title">Comfortable and Well-Maintained</div>
+                <div class="text">The room was spacious and the AC worked perfectly. Loved the in-room tea and coffee
+                    setup. The gym could use some newer equipment but overall a very comfortable stay. Would recommend
+                    to colleagues.</div>
+            </div>
+
+           
+            <div class="card">
+                <div class="name">Sunita Rao</div>
+                <div class="stars">★★★★★</div>
+                <div class="title">Staff Made All the Difference</div>
+                <div class="text">The team here genuinely cares about guests. They remembered my dietary preferences
+                    without me having to repeat them and even arranged a surprise anniversary decoration in our room.
+                    Truly five-star service.</div>
+            </div>
+
+            
+            <div class="card">
+                <div class="name">Varun Khanna</div>
+                <div class="stars">★★★☆☆</div>
+                <div class="title">Good Stay, Minor Issues</div>
+                <div class="text">The location and room size were great. However, the hot water took too long to run and
+                    the noise from the corridor was a bit disruptive at night. Breakfast variety was good. Hope to see
+                    improvements on my next visit.</div>
+            </div>
+
+    
+  </div>
+  
+
+
+  <div class="form-section">
+    <h2>Write a Review</h2>
+
+    <label for="nameInput">Your Name</label>
+    <input type="text" id="nameInput" placeholder="e.g. Sneha Kapoor" />
+
+    <label for="titleInput">Review Title</label>
+    <input type="text" id="titleInput" placeholder="e.g. Wonderful experience!" />
+
+    <label for="textInput">Your Review</label>
+    <textarea id="textInput" rows="4" placeholder="Tell us about your stay..."></textarea>
+
+    <label>Your Rating</label>
+    <div class="star-picker" id="starPicker">
+      <span data-value="1">★</span>
+      <span data-value="2">★</span>
+      <span data-value="3">★</span>
+      <span data-value="4">★</span>
+      <span data-value="5">★</span>
+    </div>
+
+    <button id="submitBtn" onclick="submitReview()">Post Review</button>
+
+    
+  </div>
+  <button id="scrollbtn">&#8679;</button>
+  <script src="feedback.js"></script>
+  <script src="index.js"></script>
+  </body>
+  </html>

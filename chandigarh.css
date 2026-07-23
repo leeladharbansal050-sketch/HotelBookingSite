@@ -1,0 +1,297 @@
+ /* body{
+    background-image: radial-gradient(circle at top,rgb(255, 255, 255),rgb(251, 255, 144),rgb(176, 248, 250));
+ } */
+ .tagchd {
+            background-image: url(images/chandigarh_front.png);
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            background-size: cover;
+            backdrop-filter: blur(10px);
+            z-index: -1;
+        }
+        
+ .tagchd .txt {
+            display: flex;
+            align-items: center;
+            gap: 1px;
+            align-self: flex-end;
+            height: 90px;
+            flex-wrap: wrap;
+            color: gold;
+            background-color: rgba(0, 0, 0, 0.6);
+
+            border-radius: 10px;
+            font-size: 40px;
+            /* animation: floa 1.5s ease-in-out infinite alternate; */
+            display: flex;
+            padding: 0px 5px;
+            margin-left: 50px;
+            font-style: oblique;
+    font-family:serif;
+
+
+        }
+
+        .tagchd .txt::after {
+            content: "";
+            width: 20%;
+            /* take full row */
+            height: 4px;
+            align-self: center;
+            display: block;
+            background: #ffc107;
+            border-radius: 50px;
+            margin-top: 5px;
+            margin: auto;
+        }
+
+        .tagchd .txt img {
+            width: 50px;
+            height: 50px;
+            display: block;
+            background: none;
+        }
+
+        .welcomemsg{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+        }
+        .welcomemsg h1,
+        .welcomemsg h3{
+            padding: 0px;
+            margin: 0px;
+        }
+
+         .welcomemsg h1{
+            color: rgb(78, 9, 9);
+            margin-top: 20px;
+         }
+
+          .welcomemsg h3{
+            color: rgb(213, 170, 13);
+          }
+
+         
+
+@media (max-width:768px) {
+    .tagchd{
+        
+
+        background-size: 190%;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 70vh;
+        margin-top: 20px;
+    
+    }
+     .tagchd .txt{
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+     }
+      .welcomemsg h1,
+        .welcomemsg h3{
+            text-align: center;
+        }
+
+}
+
+
+.placessection {
+    padding: 40px;
+    text-align: center;
+}
+
+.placescontainer {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.placecard {
+    width: 250px;
+    /* background: #fdecd1d1; */
+
+    background-image: radial-gradient(circle at top,#ffffffd1,#edffc0d1,#c4f89fd1);
+    color: rgb(84, 0, 0);
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    transition: 0.3s;
+    border: 1px dotted brown;
+}
+
+.placecard img {
+    width: 100%;
+    height: 150px;
+    /* object-fit: cover; */
+}
+
+.placecard:hover {
+    border: 1px solid brown;
+    box-shadow: 0px 4px 5px rgb(153, 253, 38);
+    transform: translatey(-5px);
+
+}
+
+
+
+.placeshead{
+    
+  overflow: hidden;
+   color: rgb(89, 7, 7);
+   text-shadow:0px 0px 5px #ffc107;
+animation: opacitya 0.8s ease alternate infinite;
+
+}
+
+
+
+@keyframes opacitya{
+from {opacity: 1;}
+to{opacity: 0;}
+}
+
+
+.placecard a {
+    transition-duration: 0.3s;
+    text-decoration: none;
+    transition: 0.3s;
+    color: #6e0909;
+    transition: 0.3s;
+
+
+}
+
+.placecard a:hover img {
+    filter: blur(5px) brightness(50%);
+
+
+}
+
+.placecard .clickmsg {
+    position: absolute;
+    top: 125px;
+    /* text-align: center; */
+    width: 100%;
+    font-size: 19px;
+    margin: auto;
+    opacity: 0;
+    top: 30%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+}
+
+.placecard a:hover .clickmsg {
+    opacity: 1;
+    color: #ffc107;
+    text-shadow: 0px 0px 4px #3b0000;
+}
+
+@media (max-width:768px) {
+    .placecard{
+        z-index:-2 ;
+    }
+}
+.visitall {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.visitall h2 {
+    color: #3b0000;
+}
+
+.visitall a {
+    padding: 10px 15px;
+    text-decoration: none;
+    background-image: radial-gradient(circle, rgba(120, 17, 17, 0.918)10%, rgb(115, 19, 19), rgb(90, 11, 11));
+    color: #ffc107;
+    font-size: 18px;
+    box-shadow: 0px 0px 5px goldenrod;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.visitall a:hover {
+    transform: scale(1.09);
+
+    color: #6e0909;
+    background: radial-gradient(circle,
+            rgba(238, 238, 96, 0.918),
+            rgb(212, 187, 24));
+}
+
+
+.footer {
+    background-color: rgb(75, 15, 26);
+    color: rgb(212, 175, 55);
+    padding: 40px 20px 10px;
+    margin-top: 50px;
+}
+
+.footercontainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footersection {
+    display: flex;
+    flex-direction: column;
+    min-width: 200px;
+}
+
+.footersection h2,
+.footersection h3 {
+    margin-bottom: 10px;
+    color: gold;
+}
+
+.footersection p,
+.footersection a {
+    font-size: 18px;
+    color: rgb(212, 175, 55);
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+}
+
+.footersection a:hover {
+    color: rgb(248, 205, 32);
+}
+
+
+.footerbot {
+    text-align: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.519);
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 19px;
+        background-color: rgb(75, 15, 26);
+    color: rgb(212, 175, 55);
+    margin: 0;
+}
+
+.mapcontainer iframe{
+    width: 300;
+    height: 200;
+    border: 0;
+    border-radius: 10px;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0px 0px 5px rgb(255, 234, 181);
+}
+
+.mapcontainer iframe:hover{
+    transform: translatey(-5px);
+        box-shadow: 0px 5px 5px rgb(100, 196, 10);
+
+}

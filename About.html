@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramuli Luxury hotel</title>
+    <link rel="stylesheet" href="index.css">
+        <link rel="shortcut icon" href="images/alphabet logo crop.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="About.css">
+    <style>
+        .nv-about{
+            border-bottom:2px solid yellow  ;
+            border-radius: 6px;
+        }
+        .nv-about a{
+            color: rgb(230, 230, 62);
+        }
+    </style>
+</head>
+<body>
+<nav class="nav">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="navtitle">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+            <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+            <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+                <div class="dropdown-content">
+                    <a href="restaurant.html">Restaurant</a>
+                    <a href="meeting.html">Meeting Hall</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="feedback.html" class="feedback">Feedback</a>
+                    <a href="about.html">About Us</a>
+                </div>
+            </div>
+            <!-- <div class="nv-about"> <a href="About.html"> About</a> </div> -->
+        </div>
+        <div class="navlogin">
+            <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+        </div>
+
+    </nav>
+
+
+    <nav class="navbarm">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="menum">
+            <div class="navlogin">
+                <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+        <div class="navtitle" id="sidebar">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+            <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+            <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+            <div class="nv-feedback">    <a href="feedback.html" class="feedback">Feedback</a> </div>
+            <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+            <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+                        <button onclick="toggleTheme()" id="themeBtn"></button>
+
+        </div>
+    </nav>
+
+    <br>
+
+    <div class="tag">
+<div class="txt" color: rgb(201, 189, 18);>About Us</div>
+        
+
+    </div>
+
+    <div class="brief">
+        Ramuli Luxury Hotel offers a perfect blend of luxury, comfort, and modern facilities. Our hotel is dedicated to providing high-quality hospitality services to ensure that every guest enjoys a relaxing and memorable stay. With well-furnished rooms, professional staff, and excellent facilities such as room service, Wi-Fi, travel assistance, and dining options. Our hotel provides a comfortable and luxurious experience for both business travelers and tourists.
+    </div>
+     <button id="scrollbtn">&#8679;</button>
+    <footer class="footer">
+        <p>© 2026 Ramuli Luxury Hotel | All Rights Reserved</p>
+    </footer>
+    <script src="index.js"></script>
+</body>
+</html>
+

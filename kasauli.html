@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramuli Luxury hotel</title>
+    <link rel="shortcut icon" href="images/alphabet logo crop.png" type="image/x-icon">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="destinations.css">
+    <style>
+        .nv-destination {
+            border-bottom: 2px solid yellow;
+            border-radius: 6px;
+        }
+
+        .nv-destination a {
+            color: rgb(230, 230, 62);
+        }
+
+        .tagdel {
+            background-image: url(imgdest/kasualifront.png);
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            background-size: cover;
+
+        }
+
+        .tagdel .txt {
+            display: flex;
+            align-items: center;
+            gap: 1px;
+            align-self: flex-end;
+            height: 90px;
+            flex-wrap: wrap;
+            color: gold;
+            background-color: rgba(0, 0, 0, 0.6);
+
+            border-radius: 10px;
+            font-size: 40px;
+            /* animation: floa 1.5s ease-in-out infinite alternate; */
+            display: flex;
+            padding: 0px 5px;
+            margin-left: 50px;
+            font-style: oblique;
+            font-family: serif;
+
+
+        }
+
+        .tagdel .txt::after {
+            content: "";
+            width: 20%;
+            /* take full row */
+            height: 4px;
+            align-self: center;
+            display: block;
+            background: #ffc107;
+            border-radius: 50px;
+            margin-top: 5px;
+            margin: auto;
+        }
+
+        .tagdel .txt img {
+            width: 50px;
+            height: 50px;
+            display: block;
+            background: none;
+        }
+    </style>
+    <link rel="stylesheet" href="delhi.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="navtitle">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+            <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+            <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+                <div class="dropdown-content">
+                    <a href="restaurant.html">Restaurant</a>
+                    <a href="meeting.html">Meeting Hall</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="feedback.html" class="feedback">Feedback</a>
+                    <a href="about.html">About Us</a>
+                </div>
+            </div>
+            <!-- <div class="nv-about"> <a href="About.html"> About</a> </div> -->
+        </div>
+        <div class="navlogin">
+            <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+        </div>
+
+    </nav>
+
+
+    <nav class="navbarm">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="menum">
+            <div class="navlogin">
+                <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+        <div class="navtitle" id="sidebar">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+            <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+            <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+            <div class="nv-feedback">    <a href="feedback.html" class="feedback">Feedback</a> </div>
+            <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+            <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+                        <button onclick="toggleTheme()" id="themeBtn"></button>
+
+        </div>
+    </nav>
+
+
+    <div class="tagdel">
+
+        <div class="txt"><img src="images/locationicon.png" alt=""><span>Kasauli</span></div>
+    </div>
+    <div class="quickbar">
+
+    <button type="submit" class="quickbtn" onclick="window.location.href='rooms.html' ">Book a stay</button>
+</div>
+
+    <div class="welcomemsg">
+        <h1>
+            Welcome To Ramuli In Kasauli
+
+        </h1>
+        <h3>
+            Experience the peaceful charm of pine-covered hills and fresh mountain air in this quiet hill retreat.
+        </h3>
+    </div>
+
+    <div class="placessection">
+    <h1 class="placeshead">Places To Visit In Kasauli</h1>
+
+    <div class="placescontainer" id="placesContainer">
+
+        <div class="placecard">
+            <img src="imgkasuli/monkey point.jpg">
+            <h3>Monkey Point</h3>
+            <p>Highest point in Kasauli with scenic views.</p>
+        </div>
+
+        <div class="placecard">
+            <img src="imgkasuli/church.jpg">
+            <h3>Christ Church</h3>
+            <p>Beautiful colonial-era church.</p>
+        </div>
+
+        <div class="placecard">
+            <img src="imgkasuli/trail.jpg">
+            <h3>Gilbert Trail</h3>
+            <p>Peaceful nature walk with valley views.</p>
+        </div>
+
+        <div class="placecard">
+            <img src="imgkasuli/sunset.jpg">
+            <h3>Sunset Point</h3>
+            <p>Famous for breathtaking sunset views.</p>
+        </div>
+
+        <div class="placecard">
+            <img src="imgkasuli/mall.jpg">
+            <h3>Mall Road</h3>
+            <p>Popular street for shopping and strolling.</p>
+        </div>
+
+        <div class="placecard">
+            <img src="imgkasuli/mankama.jpg">
+            <h3>Mankamna Temple</h3>
+            <p>Spiritual place surrounded by greenery.</p>
+        </div>
+
+        <div class="placecard">
+            <img src="imgkasuli/timber.jpg">
+            <h3>Timber Trail</h3>
+            <p>Cable car ride with stunning mountain views.</p>
+        </div>
+
+        <div class="placecard">
+            <img src="imgkasuli/park.jpg">
+            <h3>Central Park</h3>
+            <p>Quiet park ideal for relaxation.</p>
+        </div>
+
+    </div>
+</div>
+    <button id="scrollbtn">&#8679;</button>
+
+    <footer class="footer">
+        <p>&copy; 2026 Ramuli Luxury Hotel | All Rights Reserved | Made with &hearts; by Web Innovators</p>
+
+    </footer>
+    </div>
+   
+
+    
+    <script src="index.js"></script>
+
+</body>
+
+</html>

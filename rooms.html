@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramuli Luxury hotel</title>
+    <link rel="shortcut icon" href="images/alphabet logo crop.png" type="image/x-icon">
+
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="rooms.css">
+    <script src="https://kit.fontawesome.com/df4794220c.js" crossorigin="anonymous"></script>
+
+    <style>
+        .nv-rooms {
+            border-bottom: 2px solid yellow;
+            border-radius: 6px;
+        }
+
+        .nv-rooms a {
+            color: rgb(230, 230, 62);
+        }
+    </style>
+</head>
+
+<body>
+
+   <nav class="nav">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="navtitle">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+            <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+            <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+                <div class="dropdown-content">
+                    <a href="restaurant.html">Restaurant</a>
+                    <a href="meeting.html">Meeting Hall</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="feedback.html" class="feedback">Feedback</a>
+                    <a href="about.html">About Us</a>
+                </div>
+            </div>
+            <!-- <div class="nv-about"> <a href="About.html"> About</a> </div> -->
+        </div>
+        <div class="navlogin">
+            <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+        </div>
+
+    </nav>
+
+
+    <nav class="navbarm">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="menum">
+            <div class="navlogin">
+                <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+        <div class="navtitle" id="sidebar">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+            <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+            <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+            <div class="nv-feedback">    <a href="feedback.html" class="feedback">Feedback</a> </div>
+            <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+            <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+                        <button onclick="toggleTheme()" id="themeBtn"></button>
+
+        </div>
+    </nav>
+
+    <div id="allroom" class="page active">
+        <div class="tag">
+            <div class="txt">Our Rooms</div>
+        </div>
+
+        <div class="rooms-container">
+            <div class="room-card">
+                <div class="overhover" onclick="showroom('standard')">
+                    <img src="images/deluxe.avif">
+                    <div class="overlay">Click To View Details</div>
+                </div>
+                <div class="room-badge">Standard</div>
+
+                <h3>Deluxe Room</h3>
+                <p>Comfortable room with modern amenities.</p>
+                <div class="booksection">
+                    <div class="price">Rs 4500/-<br>per night</div>
+                    <div class="bookbtn" onclick="handleBookNow('Deluxe Room', 'Rs 4500/- per night')">Book Now</div>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="overhover" onclick="showroom('premium')">
+
+                    <img src="images/premium.avif" alt="">
+                    <div class="overlay">Click To View Details</div>
+                </div>
+
+                <div class="room-badge">Premium</div>
+                <h3>Luxury Suite</h3>
+                <p>Spacious suite with premium services.</p>
+                <div class="booksection">
+                    <div class="price">Rs 9800/-<br>per night</div>
+                    <div class="bookbtn" onclick="handleBookNow('Luxury Suite', 'Rs 9800/- per night')">Book Now</div>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="overhover" onclick="showroom('executive')">
+                    <img src="images/buisness.avif" alt="">
+                    <div class="overlay">Click To View Details</div>
+                </div>
+                <div class="room-badge">Buisness</div>
+
+                <h3>Executive Room</h3>
+                <p>Perfect for business travelers.</p>
+                <div class="booksection">
+                    <div class="price">Rs 6500/-<br>per night</div>
+                    <div class="bookbtn" onclick="handleBookNow('Executive Room', 'Rs 6500/- per night')">Book Now</div>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <div class="overhover" onclick="showroom('family')">
+
+                    <img src="images/family.avif" alt="">
+                    <div class="overlay">Click To View Details</div>
+                </div>
+                <div class="room-badge">Family</div>
+
+                <h3>Family Room</h3>
+                <p>Best for family stays.</p>
+                <div class="booksection">
+                    <div class="price">Rs 11500/-<br>per night</div>
+                    <div class="bookbtn" onclick="handleBookNow('Family Room', 'Rs 11500/- per night')">Book Now</div>
+                </div>
+            </div>
+
+        </div>
+        <div>
+        </div>
+    </div>
+
+
+    <!-- =======standard======= -->
+
+    <div id="standard" class="page">
+        <div class="tag">
+            <div class="txt">Standard Room</div>
+
+        </div>
+        <div class="inline-booking-container">
+            <div class="inline-booking-msg" style="display: none;">
+                Please <a href="login.html">log in</a> to book a stay.
+            </div>
+            <form class="inline-booking-form" onsubmit="submitInlineBooking(event)" novalidate>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="date" name="checkin" onchange="calculateInlineTotal(this)" required>
+                <input type="date" name="checkout" onchange="calculateInlineTotal(this)" required>
+                <input type="number" name="guests" placeholder="Guests" min="1" max="2" required>
+                <select name="destination" required>
+                    <option value="" disabled selected>Select Destination</option>
+<option value="Delhi">Delhi</option>
+                        <option value="Chandigarh">Chandigarh</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                        <option value="Kasuali">Kasuali</option>
+                        <option value="Srinagar">Srinagar</option>
+                </select>
+                <div class="inline-price-display" style="font-weight: bold; white-space: nowrap; font-size: 1.1em; display:flex; align-items:center;">Total: <span class="inline-total-amount" style="margin-left: 5px;">-</span></div>
+                <button type="submit">Book a Stay</button>
+            </form>
+        </div>
+
+        <div>
+            <div class="inform">
+                <h3>Our Standard Rooms offer a cosy stay with wooden flooring, a queen-sized bed, and modern amenities</h3>
+                
+                    <h2>Max Guests: 2</h2>
+            </div>
+            <div class="amenities">
+                <h1>Amenities</h1>
+                <div class="de">
+                    <div>🛏️ Queen Bed </div>
+                    <div>❄️ Air Conditioning </div>
+                    <div>📶 Free WiFi </div>
+                    <div>📺 LED TV </div>
+                    <div>🪟 Window View</div>
+                    <div>🧴 Bathroom cosmetics </div>
+
+                </div>
+            </div>
+            <!-- <div class="explore">
+                    <h1>Explore</h1>
+                    <div></div>
+                </div> -->
+
+            <div class="explore">
+                <h1>Explore</h1>
+
+
+                <div class="slider">
+                    <button class="prev"><span>&#8592;</span></button>
+                    <div class="room active">
+                        <img src="images/premium.avif" alt="Luxury Suite">
+                        <div class="slide-caption">Our Luxury Suite</div>
+                    </div>
+
+                    <div class="room">
+                        <img src="images/buisness.avif" alt="Executive Room">
+                        <div class="slide-caption">Executive Room</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/food service.png" alt="Executive Room">
+                        <div class="slide-caption">24/7 Food</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/swimming poolcommon.avif" alt="Executive Room">
+                        <div class="slide-caption">Our Premium Swimming Pool</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/diningarea.jpg" alt="Dinning area">
+                        <div class="slide-caption">Dinning Lounge</div>
+                    </div>
+                    <button class="next"><span>&#8594;</span></button>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div id="premium" class="page">
+        <div class="tag">
+            <div class="txt">Luxury Suite</div>
+
+        </div>
+        <div class="inline-booking-container">
+            <div class="inline-booking-msg" style="display: none;">
+                Please <a href="login.html">log in</a> to book a stay.
+            </div>
+            <form class="inline-booking-form" onsubmit="submitInlineBooking(event)" novalidate>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="date" name="checkin" onchange="calculateInlineTotal(this)" required>
+                <input type="date" name="checkout" onchange="calculateInlineTotal(this)" required>
+                <input type="number" name="guests" placeholder="Guests" min="1" max="3" required>
+                <select name="destination" required>
+                    <option value="" disabled selected>Select Destination</option>
+<option value="Delhi">Delhi</option>
+                        <option value="Chandigarh">Chandigarh</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                        <option value="Kasuali">Kasuali</option>
+                        <option value="Srinagar">Srinagar</option>
+                </select>
+                <div class="inline-price-display" style="font-weight: bold; white-space: nowrap; font-size: 1.1em; display:flex; align-items:center;">Total: <span class="inline-total-amount" style="margin-left: 5px;">-</span></div>
+                <button type="submit">Book a Stay</button>
+            </form>
+        </div>
+
+        <div>
+            <div class="inform">
+                <h3>
+                    Experience premium comfort in our Luxury Suite, featuring elegant interiors, a spacious living area, and top-tier amenities—perfect for a refined stay.
+                </h3>
+                <h2>
+                    Max Guests:3
+                </h2>
+            </div>
+            <div class="amenities">
+                <h1>Amenities</h1>
+                <div class="de">
+                    <div>🛏️ King Bed + Living Area </div>
+                    <div>📶 High-Speed WiFi </div>
+                    <div>💼 Work Desk </div>
+                    <div>&#127866; Mini Bar </div>
+                    <div>🛋️ Lounge Sofa </div>
+                    <div>📺 LED TV </div>
+                    <div>🌆 Balcony View</div>
+                    <div>🧴 Bathroom cosmetics </div>
+
+                </div>
+            </div>
+
+            <div class="explore">
+                <h1>Explore</h1>
+
+
+                <div class="slider">
+                    <button class="prev"><span>&#8592;</span></button>
+                    <div class="room active">
+                        <img src="images/premium.avif" alt="Luxury Suite">
+                        <div class="slide-caption">Our Luxury Suite</div>
+                    </div>
+
+                    <div class="room">
+                        <img src="images/buisness.avif" alt="Executive Room">
+                        <div class="slide-caption">Executive Room</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/food service.png" alt="Executive Room">
+                        <div class="slide-caption">24/7 Food</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/swimming poolcommon.avif" alt="Executive Room">
+                        <div class="slide-caption">Our Premium Swimming Pool</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/diningarea.jpg" alt="Dinning area">
+                        <div class="slide-caption">Dinning Lounge</div>
+                    </div>
+                    <button class="next"><span>&#8594;</span></button>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="executive" class="page">
+        <div class="tag">
+            <div class="txt">Executive</div>
+
+        </div>
+        <div class="inline-booking-container">
+            <div class="inline-booking-msg" style="display: none;">
+                Please <a href="login.html">log in</a> to book a stay.
+            </div>
+            <form class="inline-booking-form" onsubmit="submitInlineBooking(event)" novalidate>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="date" name="checkin" onchange="calculateInlineTotal(this)" required>
+                <input type="date" name="checkout" onchange="calculateInlineTotal(this)" required>
+                <input type="number" name="guests" placeholder="Guests" min="1" max="2" required>
+                <select name="destination" required>
+                    <option value="" disabled selected>Select Destination</option>
+              <option value="Delhi">Delhi</option>
+                        <option value="Chandigarh">Chandigarh</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                        <option value="Kasuali">Kasuali</option>
+                        <option value="Srinagar">Srinagar</option>
+                </select>
+                <div class="inline-price-display" style="font-weight: bold; white-space: nowrap; font-size: 1.1em; display:flex; align-items:center;">Total: <span class="inline-total-amount" style="margin-left: 5px;">-</span></div>
+                <button type="submit">Book a Stay</button>
+            </form>
+        </div>
+
+        <div>
+            <div class="inform">
+                <h3>
+                    Ideal for business and leisure travelers, the Executive Room offers modern design, a comfortable workspace, and enhanced amenities for a productive stay.
+
+</h3>
+<h2>
+    Max Guests: 2 
+</h2>
+            </div>
+            <div class="amenities">
+                <h1>Amenities</h1>
+                <div class="de">
+                    <div>🛏️ King Size Bed </div>
+                    <div>❄️ Air Conditioning </div>
+                    <div>🧺 Laundry Service </div>
+                    <div>💼 Work Desk</div>
+                    <div>📶 Free WiFi </div>
+                    <div>📺 Smart TV</div>
+                    <div>&#9749; Coffee Maker </div>
+                    <div>🧴 Bathroom cosmetics </div>
+
+                </div>
+            </div>
+            <div class="explore">
+                <h1>Explore</h1>
+
+
+                <div class="slider">
+                    <button class="prev"><span>&#8592;</span></button>
+                    <div class="room active">
+                        <img src="images/premium.avif" alt="Luxury Suite">
+                        <div class="slide-caption">Our Luxury Suite</div>
+                    </div>
+
+                    <div class="room">
+                        <img src="images/buisness.avif" alt="Executive Room">
+                        <div class="slide-caption">Executive Room</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/food service.png" alt="Executive Room">
+                        <div class="slide-caption">24/7 Food</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/swimming poolcommon.avif" alt="Executive Room">
+                        <div class="slide-caption">Our Premium Swimming Pool</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/diningarea.jpg" alt="Dinning area">
+                        <div class="slide-caption">Dinning Lounge</div>
+                    </div>
+                    <button class="next"><span>&#8594;</span></button>
+
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="family" class="page">
+        <div class="tag">
+            <div class="txt">Standard Room</div>
+
+        </div>
+        <div class="inline-booking-container">
+            <div class="inline-booking-msg" style="display: none;">
+                Please <a href="login.html">log in</a> to book a stay.
+            </div>
+            <form class="inline-booking-form" onsubmit="submitInlineBooking(event)" novalidate>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="date" name="checkin" onchange="calculateInlineTotal(this)" required>
+                <input type="date" name="checkout" onchange="calculateInlineTotal(this)" required>
+                <input type="number" name="guests" placeholder="Guests" min="1" max="5" required>
+                <select name="destination" required>
+                    <option value="" disabled selected>Select Destination</option>
+                   <option value="Delhi">Delhi</option>
+                        <option value="Chandigarh">Chandigarh</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                        <option value="Kasuali">Kasuali</option>
+                        <option value="Srinagar">Srinagar</option>
+                </select>
+                <div class="inline-price-display" style="font-weight: bold; white-space: nowrap; font-size: 1.1em; display:flex; align-items:center;">Total: <span class="inline-total-amount" style="margin-left: 5px;">-</span></div>
+                <button type="submit">Book a Stay</button>
+            </form>
+        </div>
+
+        <div>
+            <div class="inform">
+                <h3>“Designed for families and groups, the Family Room provides generous space, multiple beds, and a cozy atmosphere for a comfortable stay together.”
+
+                </h3>
+                <h2>Max Guests: 4–5
+</h2>
+            </div>
+            <div class="amenities">
+                <h1>Amenities</h1>
+                <div class="de">
+                    <div>🛏️ Multiple Beds </div>
+                    <div>🍽️ Dining Area </div>
+                    <div>📶 High-Speed WiFi </div>
+                    <div>🧳 Extra Storage</div>
+                    <div>📺 Large TV </div>
+                    <div>&#9749; Coffee Maker</div>
+                    <div>🧊 Mini Fridge </div>
+                    <div>🚿 Spacious Bathroom</div>
+
+                </div>
+            </div>
+
+            <div class="explore">
+                <h1>Explore</h1>
+
+
+                <div class="slider">
+                    <button class="prev"><span>&#8592;</span></button>
+                    <div class="room active">
+                        <img src="images/premium.avif" alt="Luxury Suite">
+                        <div class="slide-caption">Our Luxury Suite</div>
+                    </div>
+
+                    <div class="room">
+                        <img src="images/buisness.avif" alt="Executive Room">
+                        <div class="slide-caption">Executive Room</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/food service.png" alt="Executive Room">
+                        <div class="slide-caption">24/7 Food</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/swimming poolcommon.avif" alt="Executive Room">
+                        <div class="slide-caption">Our Premium Swimming Pool</div>
+                    </div>
+                    <div class="room">
+                        <img src="images/diningarea.jpg" alt="Dinning area">
+                        <div class="slide-caption">Dinning Lounge</div>
+                    </div>
+                    <button class="next"><span>&#8594;</span></button>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="bookingbox">
+        <div class="bookbox">
+            <button class="closex" onclick="closeBookingModal()">&#10005;</button>
+            <h2>Book Your Stay</h2>
+            <p class="room-summary">Room: <b id="bookrmname">-</b> &nbsp;|&nbsp; <b
+                    id="bookrmprice"></b></p>
+            <form onsubmit="submitBooking(event)" >
+                <div class="guestname">
+                    <div>
+                        <label>Your Name</label>
+                        <input type="text" id="guestName" placeholder="Full name">
+                    </div>
+                    <div>
+                        <label>Number of Guests</label>
+                        <input type="number" id="guests" min="1" max="10" placeholder="e.g. 2">
+                    </div>
+                </div>
+                <div style="margin-top: 10px;">
+                    <label>Destination</label>
+                    <select id="bookDestination" required style="width: 93%;">
+                        <option value="" disabled selected>Select Destination</option>
+                        <option value="Delhi">Delhi</option>
+                        <option value="Chandigarh">Chandigarh</option>
+                        <option value="Mumbai">Mumbai</option>
+                        <option value="Bengaluru">Bengaluru</option>
+                        <option value="Kasuali">Kasuali</option>
+                        <option value="Srinagar">Srinagar</option>
+                    </select>
+                </div>
+                <div class="bookdates">
+                    <div><label>Check-In</label><input type="date" id="checkIn" onchange="calculateTotalAmount()"></div>
+                    <div><label>Check-Out</label><input type="date" id="checkOut" onchange="calculateTotalAmount()"></div>
+                </div>
+                <div style="margin-top: 15px; margin-bottom: 15px; font-weight: bold; font-size: 1.1em; text-align: center;">
+                    Total Amount: <span id="displayTotalAmount">Rs 0/-</span>
+                </div>
+                <div class="bookboxbtns">
+                    <button type="submit" class="bookingsubmit">Confirm Booking</button>
+                    <button type="button" class="bookingcancel" onclick="closeBookingModal()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <button id="scrollbtn">&#8679;</button>
+    <script>
+
+        function handleBookNow(roomname, price) {
+            let isLoggedIn = localStorage.getItem("isLoggedIn");
+            if (isLoggedIn === "true") {
+                openBookingModal(roomname, price);
+            } else {
+                localStorage.setItem("pendingBookingRoom", roomname);
+                localStorage.setItem("pendingBookingPrice", price);
+                window.location.href = "login.html";
+            }
+        }
+
+
+        function openBookingModal(roomname, price,max) {
+            var modal = document.getElementById("bookingbox");
+            if (!modal) return;
+            var nameEl = document.getElementById("bookrmname");
+            var priceEl = document.getElementById("bookrmprice");
+            if (nameEl) nameEl.textContent = roomname || "Selected Room";
+            if (priceEl) priceEl.textContent = price || "";
+          
+            let searchCheckin = localStorage.getItem("searchCheckin");
+            let searchCheckout = localStorage.getItem("searchCheckout");
+            let searchGuests = localStorage.getItem("searchGuests");
+            let searchDestination = localStorage.getItem("searchDestination");
+
+            if(searchCheckin) document.getElementById("checkIn").value = searchCheckin;
+            if(searchCheckout) document.getElementById("checkOut").value = searchCheckout;
+            if(searchGuests) document.getElementById("guests").value = searchGuests;
+            if(searchDestination) document.getElementById("bookDestination").value = searchDestination;
+
+            calculateTotalAmount();
+
+            modal.style.display = "flex";
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeBookingModal() {
+            var modal = document.getElementById("bookingbox");
+            if (modal) modal.style.display = "none";
+            document.body.style.overflow = "";
+        }
+
+        function calculateTotalAmount() {
+            var checkIn = document.getElementById("checkIn");
+            var checkOut = document.getElementById("checkOut");
+            var bookrmprice = document.getElementById("bookrmprice");
+            var displayTotalAmount = document.getElementById("displayTotalAmount");
+            
+            if (!displayTotalAmount) return;
+
+let pricePerNight = Number(
+    bookrmprice.textContent
+        .replace("Rs", "")
+        .replace("/-", "")
+        .replace("per night", "")
+        .trim()
+);
+            if (checkIn && checkOut && checkIn.value && checkOut.value) {
+                let checkInDate = new Date(checkIn.value);
+                let checkOutDate = new Date(checkOut.value);
+                if (checkOutDate > checkInDate) {
+                    let timeDiff = checkOutDate.getTime() - checkInDate.getTime();
+                    let nights = Math.ceil(timeDiff / (1000 * 3600 * 24));
+                    let totalAmount = pricePerNight * nights;
+                    displayTotalAmount.textContent = "Rs " + totalAmount + "/-";
+                    return;
+                }
+            }
+            
+            displayTotalAmount.textContent = "Rs " + pricePerNight + "/-";
+        }
+
+        function calculateInlineTotal(inputElement) {
+            let form = inputElement.closest('.inline-booking-form');
+            if (!form) return;
+            
+            let checkin = form.querySelector('[name="checkin"]').value;
+            let checkout = form.querySelector('[name="checkout"]').value;
+            let displaySpan = form.querySelector('.inline-total-amount');
+
+            let parentPage = form.closest('.page');
+            let pricePerNight = 4500; // default for standard
+            if (parentPage) {
+                if (parentPage.id === "premium") pricePerNight = 9800;
+                else if (parentPage.id === "executive") pricePerNight = 6500;
+                else if (parentPage.id === "family") pricePerNight = 11500;
+            }
+
+            if (checkin && checkout) {
+                let checkInDate = new Date(checkin);
+                let checkOutDate = new Date(checkout);
+                if (checkOutDate > checkInDate) {
+                    let timeDiff = checkOutDate.getTime() - checkInDate.getTime();
+                    let nights = Math.ceil(timeDiff / (1000 * 3600 * 24));
+                    let totalAmount = pricePerNight * nights;
+                    if (displaySpan) displaySpan.textContent = "Rs " + totalAmount + "/-";
+                    return;
+                }
+            }
+            if (displaySpan) displaySpan.textContent = "-";
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            var modal = document.getElementById("bookingModal");
+            if (modal) {
+                modal.addEventListener("click", function (e) {
+                    if (e.target === modal) closeBookingModal();
+                });
+            }
+
+            let isLoggedIn = localStorage.getItem("isLoggedIn");
+            let pendingRoom = localStorage.getItem("pendingBookingRoom");
+            let pendingPrice = localStorage.getItem("pendingBookingPrice");
+
+            if (isLoggedIn === "true" && pendingRoom) {
+                openBookingModal(pendingRoom, pendingPrice);
+                localStorage.removeItem("pendingBookingRoom");
+                localStorage.removeItem("pendingBookingPrice");
+            }
+
+            let searchCheckin = localStorage.getItem("searchCheckin");
+            let searchCheckout = localStorage.getItem("searchCheckout");
+            let searchGuests = localStorage.getItem("searchGuests");
+            let searchDestination = localStorage.getItem("searchDestination");
+
+            if (searchCheckin || searchDestination) {
+                let inlineForms = document.querySelectorAll(".inline-booking-form");
+                inlineForms.forEach(form => {
+                    if(searchCheckin) form.querySelector('[name="checkin"]').value = searchCheckin;
+                    if(searchCheckout) form.querySelector('[name="checkout"]').value = searchCheckout;
+                    if(searchGuests) form.querySelector('[name="guests"]').value = searchGuests;
+                    if(searchDestination) form.querySelector('[name="destination"]').value = searchDestination;
+                    
+                    let checkinInput = form.querySelector('[name="checkin"]');
+                    if (checkinInput && checkinInput.value) {
+                        calculateInlineTotal(checkinInput);
+                    }
+                });
+            }
+
+            checkInlineBookingLogin();
+        });
+
+        function checkInlineBookingLogin() {
+            let isLoggedIn = localStorage.getItem("isLoggedIn");
+            let containers = document.querySelectorAll(".inline-booking-container");
+            containers.forEach(container => {
+                let msg = container.querySelector(".inline-booking-msg");
+                let form = container.querySelector(".inline-booking-form");
+                if (isLoggedIn === "true") {
+                    msg.style.display = "none";
+                    form.style.display = "flex";
+                } else {
+                    msg.style.display = "block";
+                    form.style.display = "none";
+                }
+            });
+        }
+
+        function submitInlineBooking(event) {
+            event.preventDefault();
+            let form = event.target;
+            const guestsInput = form.querySelector('[name="guests"]');
+            const guestCount = Number(guestsInput.value);
+            const maxGuests = Number(guestsInput.max);
+            let name = form.querySelector('[name="name"]').value;
+            let checkin = form.querySelector('[name="checkin"]').value;
+            let checkout = form.querySelector('[name="checkout"]').value;
+            let guests = form.querySelector('[name="guests"]').value;
+            let destination = form.querySelector('[name="destination"]').value;
+
+            if (name.trim() === "") {
+                customealert("Please enter your name.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (!destination) {
+                customealert("Please select a destination.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (!checkin) {
+                customealert("Please select a check-in date.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (!checkout) {
+                customealert("Please select a check-out date.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (new Date(checkout) <= new Date(checkin)) {
+                customealert("Check-out must be after check-in.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (!guests || guests < 1 ) {
+                customealert("Please enter number of guests.", { timeout: true, time: 2000 });
+                return;
+            }
+
+
+if (!guestCount || guestCount < 1) {
+    customealert("Please enter number of guests.", { timeout: true, time: 2000 });
+    return;
+}
+
+if (guestCount > maxGuests) {
+    customealert(`Maximum allowed guests is ${maxGuests}.`, { timeout: true, time: 2000 });
+    return;
+}
+
+            let parentPage = form.closest('.page');
+            let roomType = "Standard Room";
+            let pricePerNight = 4500;
+            if (parentPage) {
+                if (parentPage.id === "premium") { roomType = "Luxury Suite"; pricePerNight = 9800; }
+                else if (parentPage.id === "executive") { roomType = "Executive Room"; pricePerNight = 6500; }
+                else if (parentPage.id === "family") { roomType = "Family Room"; pricePerNight = 11500; }
+            }
+
+            let checkInDate = new Date(checkin);
+            let checkOutDate = new Date(checkout);
+            let timeDiff = checkOutDate.getTime() - checkInDate.getTime();
+            let nights = Math.ceil(timeDiff / (1000 * 3600 * 24));
+            if (nights <= 0) nights = 1;
+            let totalAmount = pricePerNight * nights;
+
+            let userStr = localStorage.getItem("user");
+            let phone = "";
+            let userObj = null;
+            if (userStr) {
+                    userObj = JSON.parse(userStr);
+                    phone = userObj.phone || "";
+            }
+            let bookingDetails = {
+                type: "Inline",
+                name: name,
+                checkIn: checkin,
+                checkOut: checkout,
+                guests: guests,
+                destination: destination,
+                phone: phone,
+                status: "Confirmed",
+                id: "BKG" + Math.floor(Math.random() * 100000),
+                roomType: roomType,
+                amount: totalAmount
+            };
+            let bookings = JSON.parse(localStorage.getItem("bookings") || "[]");
+            bookings.push(bookingDetails);
+            localStorage.setItem("bookings", JSON.stringify(bookings));
+
+            if (userObj) {
+                if (!userObj.bookings) userObj.bookings = [];
+                userObj.bookings.push(bookingDetails);
+                userObj.lastBooking = bookingDetails;
+                localStorage.setItem("user", JSON.stringify(userObj));
+            }
+
+            form.reset();
+            customealert("Booking request sent! We'll contact you shortly.", { timeout: true, time: 2000 });
+        }
+
+        function submitBooking(event) {
+            event.preventDefault();
+            var checkIn = document.getElementById("checkIn");
+            var checkOut = document.getElementById("checkOut");
+            var guests = document.getElementById("guests");
+            var guestName = document.getElementById("guestName");
+            var bookDestination = document.getElementById("bookDestination");
+
+            if (guestName && guestName.value.trim() === "") {
+                customealert("Please enter your name.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (!bookDestination || !bookDestination.value) {
+                customealert("Please select a destination.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (!checkIn || !checkIn.value) {
+                customealert("Please select a check-in date.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (!checkOut || !checkOut.value) {
+                customealert("Please select a check-out date.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (new Date(checkOut.value) <= new Date(checkIn.value)) {
+                customealert("Check-out must be after check-in.", { timeout: true, time: 2000 });
+                return;
+            }
+            if (!guests || !guests.value || guests.value < 1) {
+                customealert("Please enter number of guests.", { timeout: true, time: 2000 });
+                return;
+            }
+            
+
+            var bookrmname = document.getElementById("bookrmname");
+            var bookrmprice = document.getElementById("bookrmprice");
+            
+            let checkInDate = new Date(checkIn.value);
+            let checkOutDate = new Date(checkOut.value);
+            let timeDiff = checkOutDate.getTime() - checkInDate.getTime();
+            let nights = Math.ceil(timeDiff / (1000 * 3600 * 24));
+            if (nights <= 0) nights = 1;
+            
+            let pricePerNight = bookrmprice ? parseInt(bookrmprice.textContent.replace(/\D/g, '')) || 0 : 0;
+            let totalAmount = pricePerNight * nights;
+
+            let userStr = localStorage.getItem("user");
+            let phone = "";
+            let userObj = null;
+            if (userStr) {
+                    userObj = JSON.parse(userStr);
+                    phone = userObj.phone ;
+            }
+            let bookingDetails = {
+                roomType: bookrmname ? bookrmname.textContent : "",
+                amount: totalAmount,
+                name: guestName.value,
+                checkIn: checkIn.value,
+                checkOut: checkOut.value,
+                guests: guests.value,
+                destination: bookDestination.value,
+                phone: phone,
+                status: "Confirmed",
+                id: "BKG" + Math.floor(Math.random() * 100000)
+            };
+            let bookings = JSON.parse(localStorage.getItem("bookings") || "[]");
+            bookings.push(bookingDetails);
+            localStorage.setItem("bookings", JSON.stringify(bookings));
+
+            if (userObj) {
+                if (!userObj.bookings) userObj.bookings = [];
+                userObj.bookings.push(bookingDetails);
+                userObj.lastBooking = bookingDetails;
+                localStorage.setItem("user", JSON.stringify(userObj));
+            }
+
+            closeBookingModal();
+            customealert(`Booking request for ${bookDestination.value} sent! We'll contact you shortly.`, { timeout: true, time: 2000 });
+        }
+
+
+    </script>
+
+    <script src="index.js"></script>
+    <footer class="footer">
+        <p>&copy; 2026 Ramuli Luxury Hotel | All Rights Reserved | Made with &hearts; by Web Innovators</p>
+
+    </footer>
+
+</body>
+
+</html>

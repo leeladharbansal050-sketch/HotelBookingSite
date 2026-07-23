@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramuli Luxury hotel</title>
+    <link rel="shortcut icon" href="images/alphabet logo crop.png" type="image/x-icon">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="chandigarh.css">
+    <style>
+        .nv-destination {
+            border-bottom: 2px solid yellow;
+            border-radius: 6px;
+        }
+
+        .nv-destination a {
+            color: rgb(230, 230, 62);
+        }
+
+        body.dark .placescontainer .placecard h3{
+    color: rgb(90, 12, 12);
+
+}
+    </style>
+
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="navtitle">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+            <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+            <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+                <div class="dropdown-content">
+                    <a href="restaurant.html">Restaurant</a>
+                    <a href="meeting.html">Meeting Hall</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="feedback.html" class="feedback">Feedback</a>
+                    <a href="about.html">About Us</a>
+                </div>
+            </div>
+            <!-- <div class="nv-about"> <a href="About.html"> About</a> </div> -->
+        </div>
+        <div class="navlogin">
+            <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+        </div>
+
+    </nav>
+
+
+    <nav class="navbarm">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="menum">
+            <div class="navlogin">
+                <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+        <div class="navtitle" id="sidebar">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+            <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+            <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+            <div class="nv-feedback"> <a href="feedback.html" class="feedback">Feedback</a> </div>
+            <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+            <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+
+        </div>
+    </nav>
+    <div class="tagchd">
+
+        <div class="txt"><img src="images/locationicon.png" alt=""><span>Chandigarh</span></div>
+    </div>
+
+    <div class="quickbar">
+
+        <button type="submit" class="quickbtn" onclick="window.location.href='rooms.html' ">Book a stay</button>
+    </div>
+
+
+
+
+    <div class="welcomemsg">
+        <h1>
+            Welcome To Ramuli In Chandigarh
+        </h1>
+        <h3>
+            Enjoy serene surroundings and elegant comfort in India’s most well-planned city. </h3>
+    </div>
+    <div class="placessection">
+
+        <h2 class="placeshead">Top Places To Visit In Chandigarh</h2>
+
+        <div class="placescontainer">
+            <div class="placecard">
+
+                <a href="https://maps.app.goo.gl/jQC4LRB6ghK8h68A7" target="_blank">
+
+                    <img src="imgdest/saimandir.webp">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+                <h3>Sai Mandir</h3>
+                <p>Peaceful temple dedicated to Sai Baba with daily aarti..</p>
+            </div>
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/9cRTeS6MdotdKBJj8" target="_blank">
+                <img src="imgdest/isckon templr.jpg">
+                <div class="clickmsg">Click To Get Directions</div>
+                </a>
+                <h3>ISKCON Temple</h3>
+                <p>Spiritual temple with Radha Krishna worship, kirtan & prasadam.</p>
+            </div>
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/T5WV8QxAcnrcvS54A" target="_blank">
+                <img src="imgdest/rockgarden.jpg">
+                <div class="clickmsg">Click To Get Directions</div>
+                </a>
+                <h3>Rock Garden</h3>
+                <p>Famous sculpture garden made from waste materials.</p>
+            </div>
+
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/Dn8jWzpNDw8A48i57" target="_blank">
+                <img src="imgdest/sukhnalake.jpg">
+                <div class="clickmsg">Click To Get Directions</div>
+                </a>
+                <h3>Sukhna Lake</h3>
+                <p>Beautiful lake with boating and sunset view.</p>
+            </div>
+
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/SXPGgzF5sDzHxhwJ6" target="_blank">
+                <img src="imgdest/rosegarden.jpg">
+                <div class="clickmsg">Click To Get Directions</div>
+                </a>
+                <h3>Rose Garden</h3>
+                <p>Asia’s largest rose garden full of colors.</p>
+            </div>
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/QDCQ7nXYfVrCNjPJA" target="_blank">
+                <img src="imgdest/elante.jpg">
+                <div class="clickmsg">Click To Get Directions</div>
+                </a>
+                <h3>Elante Mall</h3>
+                <p>Largest shopping mall with brands, food & entertainment.</p>
+            </div>
+
+
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/N8wGJAuvgiKEcHdP7" target="_blank">
+                <img src="imgdest/japanesegarden.jpg">
+                <div class="clickmsg">Click To Get Directions</div>
+                </a>
+                <h3>japnese Garden</h3>
+                <p>Peaceful garden with Japanese architecture, waterfalls & meditation space.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="visitall">
+        <h2>
+Discover all top attractions effortlessly,click "Visit All" to enjoy the most efficient round-trip journey, beginning and ending at our hotel.      </h2>
+        <a href="https://maps.app.goo.gl/FPsS2Uvt6xecMNKv8" target="_blank">Visit All</a>
+    </div>
+    <button id="scrollbtn">&#8679;</button>
+
+    <footer class="footer">
+        <div class="footercontainer">
+
+
+            <div class="footersection">
+                <h3>Contact</h3>
+                <p>📍 Near Clinical Research Institute, SCO, 85, Adjoining Mangaldeep, 17C, Chandigarh, 160017</p>
+                <p>📞 +91 98515 43210</p>
+                <p>✉️ ramulihotelchd@gmail.com</p>
+            </div>
+
+            <div class="footersection">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="mapcontainer">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1629.7230137255474!2d76.77975149091131!3d30.743247996084904!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzDCsDQ0JzM1LjciTiA3NsKwNDYnNTAuNyJF!5e1!3m2!1sen!2sin!4v1778036159437!5m2!1sen!2sin"
+                    width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+    </footer>
+
+    <footer class="footerbot">
+
+        <p>&copy; 2026 Ramuli Luxury Hotel | All Rights Reserved | Made with &hearts; by Web Innovators</p>
+
+    </footer>
+<script src="index.js"></script>
+</body>
+
+</html>

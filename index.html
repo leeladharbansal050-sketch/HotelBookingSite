@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramuli Luxury hotel</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="shortcut icon" href="images/alphabet logo crop.png" type="image/x-icon">
+    <style>
+        .nv-home {
+            border-bottom: 2px solid yellow;
+            border-radius: 6px;
+        }
+
+        .nv-home a {
+            color: rgb(230, 230, 62);
+        }
+    </style>
+</head>
+
+
+
+<body>
+    <nav class="nav">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="navtitle">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+            <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+            <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+                <div class="dropdown-content">
+                    <a href="restaurant.html">Restaurant</a>
+                    <a href="meeting.html">Meeting Hall</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="feedback.html" class="feedback">Feedback</a>
+                    <a href="about.html">About Us</a>
+                </div>
+            </div>
+            <!-- <div class="nv-about"> <a href="About.html"> About</a> </div> -->
+        </div>
+        <div class="navlogin">
+            <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+        </div>
+
+    </nav>
+
+
+    <nav class="navbarm">
+        <div class="logoname">
+
+            
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="menum">
+            <div class="navlogin">
+                <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+        <div class="navtitle" id="sidebar">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+            <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+            <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+            <div class="nv-feedback">    <a href="feedback.html" class="feedback">Feedback</a> </div>
+            <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+            <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+                        <button onclick="toggleTheme()" id="themeBtn"></button>
+
+        </div>
+    </nav>
+
+    <div class="taghome">
+        <div class="welcome">Welcome to Ramuli <br> <span>luxury with in reach </span> </div>
+    </div>
+
+    <div class="quickbar">
+
+        <button type="submit" class="quickbtn" onclick="window.location.href='rooms.html' ">Book a stay</button>
+    </div>
+
+
+    <div class="slideshow">
+        <h1>The Glimpses Of Ramuli</h1>
+        <div class="slideshowBox">
+            <div class="slide active-slide">
+                <img src="images/premium.avif" alt="Luxury Suite">
+                <div class="slide-caption">Our Luxury Suite</div>
+            </div>
+
+            <div class="slide">
+                <img src="images/buisness.avif" alt="Executive Room">
+                <div class="slide-caption">Executive Room</div>
+            </div>
+            <div class="slide">
+                <img src="images/food service.png" alt="Executive Room">
+                <div class="slide-caption">24/7 Food</div>
+            </div>
+            <div class="slide">
+                <img src="images/swimming poolcommon.avif" alt="Executive Room">
+                <div class="slide-caption">Our Premium Swimming Pool</div>
+            </div>
+            <div class="slide">
+                <img src="images/diningarea.jpg" alt="Dinning area">
+                <div class="slide-caption">Dinning Lounge</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="hmdestsection">
+        <h1>Featured Destinations</h1>
+        <div class="destcontainer">
+            <div class="destcard">
+                <img src="images/front night.png" alt="Delhi">
+                <h3>Delhi</h3>
+                <a href="delhi.html" class="dest-link">Explore</a>
+            </div>
+            <div class="destcard">
+                <img src="images/chandigarh_front.png" alt="Chandigarh">
+                <h3>Chandigarh</h3>
+                <a href="chandigarh.html" class="dest-link">Explore</a>
+            </div>
+            <div class="destcard">
+                <img src="images/mumbai_front.jpg" alt="Mumbai">
+                <h3>Mumbai</h3>
+                <a href="destinations.html" class="dest-link">Explore</a>
+            </div>
+            <div class="destcard">
+                <img src="images/bangaluru_front.jpeg" alt="Bengaluru">
+                <h3>Bengaluru</h3>
+                <a href="destinations.html" class="dest-link">Explore</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hmroomscontainer">
+        <h1>Our Best Rooms </h1>
+
+        <div class="hmroomcardcontainer">
+            <div class="hmroomcard">
+                <img src="images/premium.avif" alt="">
+                <h3>Luxury Suite</h3>
+                <p>Spacious suite with premium services.</p>
+            </div>
+            <div class="hmroomcard">
+                <img src="images/buisness.avif" alt="">
+                <h3>Executive Room</h3>
+                <p>Perfect for business travelers.</p>
+            </div>
+            <div class="hmroomcard">
+                <img src="images/family.avif" alt="">
+                <h3>Family Room</h3>
+                <p>Best for family stays.</p>
+            </div>
+        </div>
+        <div>
+            <a href="rooms.html" class="viewbtn">View More</a>
+        </div>
+    </div>
+
+    <div class="featuresection">
+        <div class="featureimg">
+            <img src="images/diningarea.jpg" alt="Restaurant">
+        </div>
+        <div class="featuretext">
+            <h2>Culinary Excellence</h2>
+            <p>Experience world-class dining at our 24/7 multi-cuisine restaurant. From local delicacies to
+                international favorites, our chefs prepare every meal with passion and perfection.</p>
+            <a href="restaurant.html" class="feature-btn">Explore Menu</a>
+        </div>
+    </div>
+
+    <div class="featuresection meet">
+        <div class="featuretext">
+            <h2>Meetings & Events</h2>
+            <p>Host your corporate events, weddings, and parties in our state-of-the-art halls. We provide premium
+                catering, decoration, and seamless event management.</p>
+            <a href="meeting.html" class="feature-btn">Plan Your Event</a>
+        </div>
+        <div class="featureimg">
+            <img src="meeting.webp" alt="Meeting Hall">
+        </div>
+    </div>
+
+    <div class="hmservices">
+        <h1>Our Services</h1>
+        <div class="hmfac">
+            <div class="hmcardfac">
+                <div class="img"><img src="images/parking.png" alt="Parking Facilities"></div>
+                <div class="hmfactag">Parking Facilities</div>
+            </div>
+            <div class="hmcardfac">
+                <div class="img"><img src="images/food service.png" alt=""></div>
+                <div class="hmfactag">24/7 Food Service </div>
+            </div>
+            <div class="hmcardfac">
+                <div class="img"><img src="images/wifi.webp" alt=""></div>
+                <div class="hmfactag">Free Internet Access</div>
+            </div>
+        </div>
+        <div class="viewfacbtn">
+            <a href="services.html" class="viewbtn">View More</a>
+        </div>
+    </div>
+
+    <div>
+        <div class="reviewhome">
+            <h1>What Our Guests Say</h1>
+            <div class="review-container">
+                <div class="review-card">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"An absolutely stunning experience. The rooms were immaculate and the staff were incredibly warm
+                        and welcoming. Will definitely return!"</p>
+                    <div class="author">Priya Sharma</div>
+                    <div class="location">New Delhi, India</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"The best hotel stay I have had in years. The food service at midnight was a lifesaver and the
+                        pool area is simply gorgeous."</p>
+                    <div class="author">Rahul Mehra</div>
+                    <div class="location">Mumbai, India</div>
+                </div>
+                <div class="review-card">
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                    <p>"Perfect for business travel. Fast Wi-Fi, quiet rooms and a great breakfast spread. The travel
+                        desk helped plan my entire trip."</p>
+                    <div class="author">Ananya Kapoor</div>
+                    <div class="location">Bengaluru, India</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <button id="scrollbtn">&#8679;</button>
+    <footer class="footer">
+        <div class="footercontainer">
+
+            <div class="footersection">
+                <h2>Ramuli Luxury Hotel</h2>
+                <p>Experience luxury and comfort with world-class services and unforgettable stays.</p>
+            </div>
+
+            <div class="footersection">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footersection">
+                <h3>Contact</h3>
+                <p>📍 Banur, Punjab, India</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉️ info@ramulihotel.com</p>
+            </div>
+
+            <div class="footersection">
+                <h3>Follow Us</h3>
+                <div class="socials">
+                    <a href="#"><img src="images/Instagram_icon.png" alt=""></a>
+                    <a href="#"><img src="images/YouTube_.png" alt=""></a>
+                    <a href="#"><img src="images/Twitter_new_X_logo.png" alt=""></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footerbottom">
+            <p>&copy; 2026 Ramuli Luxury Hotel | All Rights Reserved | Made with &hearts; by Web Innovators</p>
+
+        </div>
+    </footer>
+    <script src="index.js"></script>
+    <script>
+        let slides = document.querySelectorAll(".slide");
+        let currentSlide = 0;
+        function showSlide(index) {
+            slides.forEach(slide => {
+                slide.classList.remove("active-slide");
+            });
+            slides[index].classList.add("active-slide");
+        }
+
+        setInterval(() => {
+            currentSlide++;
+            if (currentSlide >= slides.length) {
+                currentSlide = 0;
+            }
+            showSlide(currentSlide);
+        }, 2000);
+    </script>
+</body>
+
+</html>

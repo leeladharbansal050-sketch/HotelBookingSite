@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramuli Luxury hotel</title>
+    <link rel="shortcut icon" href="images/alphabet logo crop.png" type="image/x-icon">
+    <link rel="stylesheet" href="index.css">
+    <style>
+        .nv-destination {
+            border-bottom: 2px solid yellow;
+            border-radius: 6px;
+        }
+
+        .nv-destination a {
+            color: rgb(230, 230, 62);
+        }
+
+        .tagdel {
+            background-image: url(images/front\ night.png);
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            background-size: cover;
+
+        }
+    </style>
+    <link rel="stylesheet" href="delhi.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="navtitle">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+            <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+            <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+                <div class="dropdown-content">
+                    <a href="restaurant.html">Restaurant</a>
+                    <a href="meeting.html">Meeting Hall</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="feedback.html" class="feedback">Feedback</a>
+                    <a href="about.html">About Us</a>
+                </div>
+            </div>
+            <!-- <div class="nv-about"> <a href="About.html"> About</a> </div> -->
+        </div>
+        <div class="navlogin">
+            <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+        </div>
+
+    </nav>
+
+
+    <nav class="navbarm">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="menum">
+            <div class="navlogin">
+                <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+        <div class="navtitle" id="sidebar">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+            <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+            <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+            <div class="nv-feedback">    <a href="feedback.html" class="feedback">Feedback</a> </div>
+            <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+            <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+                        <button onclick="toggleTheme()" id="themeBtn"></button>
+
+        </div>
+    </nav>
+
+    <div class="tagdel">
+
+        <div class="txt"><img src="images/locationicon.png" alt=""><span>Delhi</span></div>
+    </div>
+<div class="quickbar">
+
+    <button type="submit" class="quickbtn" onclick="window.location.href='rooms.html' ">Book a stay</button>
+</div>
+       
+    </div>
+
+    <div class="welcomemsg" style="margin-top: 40px;">
+        <h1>
+            Welcome To Ramuli In Delhi
+        </h1>
+        <h3>
+            Experience the perfect blend of history and modern luxury in the heart of the capital.
+        </h3>
+        <p class="about-prop" >
+            Located in the prestigious Chanakyapuri diplomatic enclave, Ramuli Delhi offers an oasis of calm just minutes away from the bustling city center and Indira Gandhi International Airport. Enjoy our lush gardens, elegant architecture, and world-class hospitality tailored for the modern traveler.
+        </p>
+    </div>
+
+    <div class="placessection">
+        <h1 class="placeshead">Top Places To Visit In Delhi</h1>
+
+        <div class="placescontainer" id="placesContainer">
+
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/iRujgjKj23jmX3QB7" target="_blank">
+                    <img src="imgdest/redfort.jpg">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+                <h3>Red Fort</h3>
+                <p>Historic Mughal fort and UNESCO site.</p>
+
+            </div>
+
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/52xS3FsTF5Vvd38f8" target="_blank">
+
+                    <img src="imgdest/qutub.jpg">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+
+                <h3>Qutub Minar</h3>
+                <p>World’s tallest brick minaret.</p>
+            </div>
+
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/sBGQBJbd16xYmt758" target="_blank">
+
+                    <img src="imgdest/gateindia.jpg">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+
+                <h3>India Gate</h3>
+                <p>Famous war memorial in Delhi.</p>
+            </div>
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/FWNAn8xduWfrY7ZY6
+                " target="_blank">
+
+                    <img src="imgdest/lotus temple.jpg">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+
+                <h3>Lotus Temple</h3>
+                <p>Famous for its lotus-shaped design.</p>
+            </div>
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/cqiUWxzmTYxcRnSR9" target="_blank">
+
+                    <img src="imgdest/akshardham.jpg">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+
+                <h3>Akshardham Temple</h3>
+                <p>Beautiful temple with light & water show.</p>
+            </div>
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/1gZQnb6W7XW8GjMf6" target="_blank">
+
+                    <img src="imgdest/jama masjid.jpg">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+
+                <h3>Jama Masjid</h3>
+                <p>One of the largest mosques in India.</p>
+            </div>
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/2NHXQRrepfTYWLSp6" target="_blank">
+
+                    <img src="imgdest/lodhi garden.jpg">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+
+                <h3>Lodhi Garden</h3>
+                <p>Peaceful park for relaxation and walks.</p>
+            </div>
+            <div class="placecard">
+                <a href="https://maps.app.goo.gl/DpRqXn3ZYdKo6C23A" target="_blank">
+
+                    <img src="imgdest/tomb.jpg">
+                    <div class="clickmsg">Click To Get Directions</div>
+                </a>
+
+                <h3>Humayun's Tomb</h3>
+                <p>Historic tomb and Mughal architecture.</p>
+            </div>
+        </div>
+    </div>
+    <div class="visitall">
+        <h2>
+Discover all top attractions effortlessly,click "Visit All" to enjoy the most efficient round-trip journey, beginning and ending at our hotel.      </h2>
+        <a href="https://maps.app.goo.gl/4yt2Xz6fUJAXjKR69" target="_blank">Visit All</a>
+    </div>
+
+    </div>
+
+
+    <div class="transitinfo">
+        <h1 class="transithead" style="text-align: center;">How To Reach Us</h1>
+        <div class="transitcards">
+           
+            <a href="https://maps.app.goo.gl/aT9s7QodhncYiNmz8" target="_blank"><div class="tcard">
+                <h3>✈️ Airport</h3>
+                <p>15 km from Indira Gandhi International Airport (DEL) - approx. 30 min drive.</p>
+            </div>
+            </a>
+              <a href="https://maps.app.goo.gl/7Yb9k1hveJsib5Ff8" target="_blank">
+            <div class="tcard">
+                <h3>🚆 Train Station</h3>
+              <p>8 km from New Delhi Railway Station (NDLS).- approx. 15 min drive.</p>
+            </div>
+            </a>
+            <div class="tcard">
+                <h3>🚐 Shuttle Service</h3>
+                <p>Complimentary airport pickup available for Premium members.</p>
+            </div>
+        </div>
+    </div>
+     <button id="scrollbtn">&#8679;</button>
+    <footer class="footer">
+        <div class="footercontainer">
+
+
+            <div class="footersection">
+                <h3>Contact</h3>
+                <p>📍 Akhaura Block, Bapu dham, Chanakyapuri, New Delhi, Delhi 110021</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉️ ramulihoteldelhi@gmail.com</p>
+            </div>
+
+            <div class="footersection">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="rooms.html">Rooms</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="mapcontainer">
+<iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3329.7621407654915!2d77.1693150752877!3d28.59700997568416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjjCsDM1JzQ5LjIiTiA3N8KwMTAnMTguOCJF!5e1!3m2!1sen!2sin!4v1777895225214!5m2!1sen!2sin" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade " ></iframe>            </div>
+    </footer>
+
+    <footer class="footerbot">
+
+        <p>&copy; 2026 Ramuli Luxury Hotel | All Rights Reserved | Made with &hearts; by Web Innovators</p>
+
+    </footer>
+    </div>
+
+
+    </script>
+    <script src="index.js"></script>
+
+</body>
+
+</html>

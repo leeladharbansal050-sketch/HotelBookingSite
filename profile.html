@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramuli – My Profile</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;1,400&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet" />
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="profile.css">
+  <style>
+
+  </style>
+</head>
+
+<body>
+
+  <nav class="nav">
+    <div class="logoname">
+      <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+        <img src="images/hotel_name.png" class="nameimg"></a>
+    </div>
+    <div class="navtitle">
+      <div class="nv-home"> <a href="index.html">Home</a> </div>
+      <div class="nv-Services"><a href="services.html">Services</a> </div>
+      <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+      <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+      <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+      <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+        <div class="dropdown-content">
+          <a href="restaurant.html">Restaurant</a>
+          <a href="meeting.html">Meeting Hall</a>
+          <a href="review.html">Reviews</a>
+          <a href="feedback.html" class="feedback">Feedback</a>
+          <a href="about.html">About Us</a>
+        </div>
+      </div>
+    </div>
+    <div class="navlogin">
+      <button onclick="toggleTheme()" id="themeBtn"></button>
+    </div>
+  </nav>
+
+  <nav class="navbarm">
+    <div class="logoname">
+      <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+        <img src="images/hotel_name.png" class="nameimg"></a>
+    </div>
+    <div class="menum">
+      <div class="navlogin">
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+    </div>
+    <div class="navtitle" id="sidebar">
+      <div class="nv-home"> <a href="index.html">Home</a> </div>
+      <div class="nv-Services"><a href="services.html">Services</a> </div>
+      <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+      <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+      <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+      <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+      <div class="nv-feedback"> <a href="feedback.html" class="feedback">Feedback</a> </div>
+      <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+      <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+      <button onclick="toggleTheme()" id="themeBtn"></button>
+    </div>
+  </nav>
+
+  
+  <div class="page">
+
+    
+    <div class="header">
+      <div class="avatar" id="avatar">R</div>
+      <div class="info">
+        <div class="name" id="Name">Guest User</div>
+        <div class="email" id="Email">—</div>
+        <span class="member">✦ Ramuli Member</span>
+      </div>
+      <button class="btn-logout" onclick="logout()">⎋ Logout</button>
+    </div>
+
+    
+    <div class="section">Account Details</div>
+    <div class="grid">
+      <div class="card">
+        <div class="label">Full Name</div>
+        <div class="value" id="detailName">—</div>
+      </div>
+      <div class="card">
+        <div class="label">Email Address</div>
+        <div class="value" id="detailEmail">—</div>
+      </div>
+      <div class="card">
+        <div class="label">Phone Number</div>
+        <div class="value" id="detailPhone">—</div>
+      </div>
+
+    </div>
+
+    
+    <div class="section">Your Bookings</div>
+    <div id="bookingsContainer">
+      <div class="booking-card">
+        <div class="no-booking">No bookings yet. Start exploring our destinations!</div>
+      </div>
+    </div>
+
+    
+    <div class="section">Quick Actions</div>
+    <div class="actions">
+      <button class="btn-action primary" onclick="window.location.href='rooms.html'">Book a Room</button>
+      <button class="btn-action" onclick="logout()">Logout</button>
+    </div>
+
+  </div>
+    <button id="scrollbtn">&#8679;</button>
+
+  <script src="profile.js">
+  </script>
+
+<script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Reviews</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="shortcut icon" href="images/alphabet logo crop.png" type="image/x-icon">
+  <link rel="stylesheet" href="review.css">
+</head>
+<body>
+ 
+   <nav class="nav">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="navtitle">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destination</a> </div>
+
+            <div class="nv-contact"> <a href="contact.html"> Contact</a> </div>
+            <div class="nv-more dropdown"><span>More</span><span class="downarrow">&#11167;</span>
+
+                <div class="dropdown-content">
+                    <a href="restaurant.html">Restaurant</a>
+                    <a href="meeting.html">Meeting Hall</a>
+                    <a href="review.html">Reviews</a>
+                    <a href="feedback.html" class="feedback">Feedback</a>
+                    <a href="about.html">About Us</a>
+                </div>
+            </div>
+            <!-- <div class="nv-about"> <a href="About.html"> About</a> </div> -->
+        </div>
+        <div class="navlogin">
+            <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            <button onclick="toggleTheme()" id="themeBtn"></button>
+        </div>
+
+    </nav>
+
+
+    <nav class="navbarm">
+        <div class="logoname">
+            <a href="index.html"><img src="images/building logo.png" alt="" id="logoalph">
+                <img src="images/hotel_name.png" class="nameimg"></a>
+        </div>
+        <div class="menum">
+            <div class="navlogin">
+                <div class="nv-login"> <a href="login.html">Sign in</a> </div>
+            </div>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+        <div class="navtitle" id="sidebar">
+            <div class="nv-home"> <a href="index.html">Home</a> </div>
+            <div class="nv-Services"><a href="services.html">Services</a> </div>
+            <div class="nv-rooms"> <a href="rooms.html"> Rooms</a> </div>
+            <div class="nv-destination"> <a href="destinations.html">Destinations</a> </div>
+            <div class="nv-restaurant"><a href="restaurant.html">Restaurant</a></div>
+            <div class="nv-review"> <a href="review.html">Reviews</a> </div>
+            <div class="nv-feedback">    <a href="feedback.html" class="feedback">Feedback</a> </div>
+            <div class="nv-contact"> <a href="contact.html">Contact</a> </div>
+            <div class="nv-about"> <a href="About.html"> About Us</a> </div>
+                        <button onclick="toggleTheme()" id="themeBtn"></button>
+
+        </div>
+    </nav>
+     <div class="tag">
+<div class="txt" color: rgb(201, 189, 18);>Reviews</div>
+        
+
+    </div>
+    <div class="reviews-section">
+        <h2>Guest Reviews </h2>
+       
+ 
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterByState('all', this)">All</button>
+            <button class="filter-btn" onclick="filterByState('bengaluru', this)">Bengaluru</button>
+            <button class="filter-btn" onclick="filterByState('delhi', this)">Delhi</button>
+            <button class="filter-btn" onclick="filterByState('chandigarh', this)">Chandigarh</button>
+            <button class="filter-btn" onclick="filterByState('mumbai', this)">Mumbai</button>
+            <button class="filter-btn" onclick="filterByState('srinagar', this)">Srinagar</button>
+            <button class="filter-btn" onclick="filterByState('kasauli', this)">Kasauli</button>
+        </div>
+    </div>
+ 
+    <div class="container">
+ 
+        <div class="card" data-state="bengaluru">
+            <div class="state-tag">📍 Bengaluru</div>
+            <div class="name">Rohan Iyer</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Best business hotel in the city!</div>
+            <div class="text">I stay here every time I visit Bengaluru for work. The rooms are spotless, the Wi-Fi is blazing fast, and the rooftop restaurant has a stunning skyline view. Feels like home away from home.</div>
+        </div>
+ 
+        <div class="card" data-state="bengaluru">
+            <div class="state-tag">📍 Bengaluru</div>
+            <div class="name">Divya Krishnamurthy</div>
+            <div class="stars">★★★★☆</div>
+            <div class="title">Lovely stay near Indiranagar</div>
+            <div class="text">The location is perfect — close to the metro and surrounded by great cafes. The breakfast spread was impressive with both South Indian and continental options. The pool area was a little small but clean.</div>
+        </div>
+ 
+        <div class="card" data-state="bengaluru">
+            <div class="state-tag">📍 Bengaluru</div>
+            <div class="name">Karthik Suresh</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Exceptional hospitality</div>
+            <div class="text">Checked in late at night after a delayed flight and the staff went out of their way to arrange a warm meal. That kind of care is rare. The room was large, well-lit, and the bed incredibly comfortable.</div>
+        </div>
+ 
+        <div class="card" data-state="delhi">
+            <div class="state-tag">📍 Delhi</div>
+            <div class="name">Anika Malhotra</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Royal experience in the capital!</div>
+            <div class="text">Staying here in Delhi felt grand from the moment we arrived. The lobby is elegant, service is white-glove, and the location near Connaught Place made sightseeing so easy. Highly recommended for families.</div>
+        </div>
+ 
+        <div class="card" data-state="delhi">
+            <div class="state-tag">📍 Delhi</div>
+            <div class="name">Sameer Bhatia</div>
+            <div class="stars">★★★★☆</div>
+            <div class="title">Great value for Delhi</div>
+            <div class="text">For a city where hotels can be overpriced, this one delivers real value. Clean rooms, attentive staff, and the in-house restaurant's butter chicken is genuinely incredible. Will be back next month.</div>
+        </div>
+ 
+        <div class="card" data-state="delhi">
+            <div class="state-tag">📍 Delhi</div>
+            <div class="name">Pooja Arora</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Perfect for a family trip</div>
+            <div class="text">We came for a family wedding and the hotel handled everything seamlessly — room upgrades, babysitting, transport. The kids loved the pool and the staff surprised them with a birthday cake. Absolutely wonderful.</div>
+        </div>
+ 
+        <div class="card" data-state="chandigarh">
+            <div class="state-tag">📍 Chandigarh</div>
+            <div class="name">Harpreet Gill</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">The cleanest hotel I have stayed in</div>
+            <div class="text">Chandigarh is already India's cleanest city and this hotel matches that energy perfectly. Spotless rooms, fresh linen, and a garden-facing view that is peaceful and green. The evening walk to Sukhna Lake was lovely.</div>
+        </div>
+ 
+        <div class="card" data-state="chandigarh">
+            <div class="state-tag">📍 Chandigarh</div>
+            <div class="name">Manpreet Kaur</div>
+            <div class="stars">★★★★☆</div>
+            <div class="title">Comfortable and well-located</div>
+            <div class="text">The hotel is right in Sector 17 so shopping and food are all within walking distance. Rooms are spacious and the staff is warm. The North Indian food at the restaurant was authentic and filling.</div>
+        </div>
+ 
+        <div class="card" data-state="chandigarh">
+            <div class="state-tag">📍 Chandigarh</div>
+            <div class="name">Gurpreet Singh</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Outstanding weekend getaway</div>
+            <div class="text">Drove down from Punjab for a weekend and it was worth every kilometre. Beautiful property, well-maintained grounds, and the spa package was deeply relaxing. Chandigarh is underrated and so is this hotel.</div>
+        </div>
+ 
+        <div class="card" data-state="mumbai">
+            <div class="state-tag">📍 Mumbai</div>
+            <div class="name">Zara Merchant</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Sea view that took my breath away</div>
+            <div class="text">Woke up to a full Arabian Sea view from our room — honestly did not want to leave. The hotel is beautifully designed, the seafood at the restaurant is outstanding, and the staff remembered my name every single time.</div>
+        </div>
+ 
+        <div class="card" data-state="mumbai">
+            <div class="state-tag">📍 Mumbai</div>
+            <div class="name">Rahul Desai</div>
+            <div class="stars">★★★★☆</div>
+            <div class="title">Top pick for business in Mumbai</div>
+            <div class="text">Located close to BKC which made my meetings super convenient. Room was modern, quiet despite the city outside, and the concierge arranged my taxi every morning without me even asking. Efficient and professional.</div>
+        </div>
+ 
+        <div class="card" data-state="mumbai">
+            <div class="state-tag">📍 Mumbai</div>
+            <div class="name">Nisha Patel</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Mumbai magic at its finest</div>
+            <div class="text">From the Gateway of India view to the rooftop bar at sunset, this hotel captures the spirit of Mumbai perfectly. The staff was incredibly helpful in recommending local food spots too. A truly 5-star experience.</div>
+        </div>
+ 
+        <div class="card" data-state="srinagar">
+            <div class="state-tag">📍 Srinagar</div>
+            <div class="name">Aditi Sharma</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Dal Lake views — simply magical</div>
+            <div class="text">Words cannot describe waking up to the Dal Lake from your window. The hotel arranged a shikara ride at sunrise, Kashmiri wazwan dinner, and a day trip to Gulmarg. Every detail was taken care of. A dream trip.</div>
+        </div>
+ 
+        <div class="card" data-state="srinagar">
+            <div class="state-tag">📍 Srinagar</div>
+            <div class="name">Farhan Qureshi</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Heaven on earth — truly</div>
+            <div class="text">The Srinagar property is set amidst Chinar trees with the lake shimmering in the distance. The Kashmiri staff are warm, gentle, and so proud of their culture. The food — especially the rogan josh — was the best I have had.</div>
+        </div>
+ 
+        <div class="card" data-state="srinagar">
+            <div class="state-tag">📍 Srinagar</div>
+            <div class="name">Meena Bhat</div>
+            <div class="stars">★★★★☆</div>
+            <div class="title">Peaceful retreat in the valley</div>
+            <div class="text">Visited in autumn when the Chinar trees were turning gold — the hotel grounds looked like a painting. Rooms had traditional Kashmiri woodwork and carpets. The only minor issue was slow hot water in the morning.</div>
+        </div>
+ 
+        <div class="card" data-state="kasauli">
+            <div class="state-tag">📍 Kasauli</div>
+            <div class="name">Simran Thakur</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">A hidden gem in the hills!</div>
+            <div class="text">Kasauli is such an underrated destination and this hotel does it full justice. The colonial-style building, pine-scented air, and misty valley views made for the most relaxing weekend I have had in years.</div>
+        </div>
+ 
+        <div class="card" data-state="kasauli">
+            <div class="state-tag">📍 Kasauli</div>
+            <div class="name">Nikhil Chauhan</div>
+            <div class="stars">★★★★★</div>
+            <div class="title">Perfect escape from the city</div>
+            <div class="text">Drove up from Chandigarh and the hotel was the perfect reward at the end of the winding road. The fireplace in the room, hot maggi on the terrace, and a sky full of stars at night — this is exactly what I needed.</div>
+        </div>
+ 
+        <div class="card" data-state="kasauli">
+            <div class="state-tag">📍 Kasauli</div>
+            <div class="name">Preethi Nanda</div>
+            <div class="stars">★★★★☆</div>
+            <div class="title">Cosy, calm and charming</div>
+            <div class="text">The Kasauli property feels like a cozy mountain cottage. Stone walls, wooden floors, warm blankets — everything felt handpicked. The guided nature walk through the pine forest was a beautiful surprise add-on.</div>
+        </div>
+ 
+    </div>
+    <p class="no-results" id="noResults" style="display:none;">No reviews found for this destination yet.</p>
+ <button id="scrollbtn">&#8679;</button>
+    <script src="review.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
